@@ -47,7 +47,6 @@
 	{	// generic class
 		"name": "Monster",
 		"movementType": "Land",
-		"uniqueTo": "Barbarians",
 		"uniques": [
 			"Cannot be purchased",
 			"Unbuildable",
@@ -58,7 +57,7 @@
 		"name": "Trolls",
 		"movementType": "Land",
 		"uniques": [
-			"[This Unit] gains the [yerded] promotion <for [10] turns>",  // No monsters are showing up?
+			//"[This Unit] gains the [yerded] promotion <for [10] turns>",  // No monsters are showing up?
 			//"[This Unit] is destroyed <upon losing the [yerded] status>",  // Let's see if a status is removed then re-added every turn
 			"Cannot be purchased",
 			"Unbuildable",
