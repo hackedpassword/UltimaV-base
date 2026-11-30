@@ -70,7 +70,9 @@
 		"requiredTech": "Summoning",
 		"promotions": [],
 		"attackSound": "metalhit",
-		"uniques": ["Can transform to [Adventurer2] <for [0] movement>"]
+		"uniques": ["Can transform to [Adventurer2] <for [0] movement>", 
+			
+		],
 	},{
 		"name": "Adventurer2",
 		"unitType": "Adventurers",
