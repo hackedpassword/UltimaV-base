@@ -166,6 +166,7 @@
 		"name": "Orc",
 		"unitType": "Monster",
 		"movement": 1,
+		"uniqueTo": "Barbarians",
 		"strength": 30,
 		"uniques": [
 			"Destroys tile improvements when attacking",
