@@ -36,7 +36,7 @@
 		"name": "Adventurers",
 		"movementType": "Land",
 		"uniques": [
-			"[This Unit] gains the [yerded] status for [10] turns(s)",
+			"[This Unit] gains the [yerded] status for [10] turn(s)",
 			"Double movement in [River]",
 			"Never appears as a Barbarian unit",
 			"Cannot be purchased",
