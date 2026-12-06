@@ -1,5 +1,3 @@
-![](https://raw.githubusercontent.com/hackedpassword/Unciv-Assets/refs/heads/main/Images/Ultima%20V/murky.png)
-
 # UltimaV base mod total conversion
 ![](Images/TileSets/Ultima/Tiles/Citadel.png) Ultima V series **total conversion** mod ![](Images/TileSets/Ultima/Tiles/Citadel.png)
 
@@ -9,6 +7,47 @@
 	  ✅ Edges: UltimaV
 	  ✅ Maps: Britannia Overworld
 	  ✅ Skins: UltimaV, Minimal
+
+# Newest updates
+
+## Moongate travel, **perfected**
+
+![](https://raw.githubusercontent.com/hackedpassword/Unciv-Assets/refs/heads/main/Images/Ultima%20V/moongate%20travel.png)
+
+We now have the ability to step into any moongate and transport directly to any other moongate, at any time, for any player.
+
+How, especially if the map is unseen/blacked out at game start, and there's no tile targets? We're using several technics at once. First, we need moongate destinations to appear. When the avatar steps into a moongate tile, we assign all moongate tiles on the map to this player, thus the tile control bubble seen. All moongate destinations then appear on the map in the black. Next, we enable a paradrop teleport for moongate tiles by granting the avatar an action (promotion). On the avatars' next turn, the player uses the teleport button (currently wrongly using in por per translations glob), selects the destination moongate, blink! There we are!
+
+There's a few additional mechanics to make this gameplay perfect. The player first has to set up a camp (found city equiv)). Enabling the teleport means we have to carry that ability over to the next turn because paradrop only works when movement is full. We have to lose the action when either stepping out of the tile, or completing the teleport. We don't want to allow bouncing to another destination upon teleport so the avatar has to leave the tile and return to teleport again. The teleport trigger unit ability is managed as to being available when expected, and gone when expected. The moongate tiles remain owned until another player steps onto one. Tile ownership is not a gameplay element here, a stark change from Unciv gameplay, but may find some use later.
+
+We use a combination of triggers and target types to accomplish all this - unit, promotion, improvement, and terrainfeature. Currently only the avatar unit can do this so his friends get left behind, sorry guys lol! Will add this action to party members later.
+
+## Playable game!
+
+The Ultima base total conversion mod is in a state of being playable! Enemies spawn in the world, there's a few things to collect, couple party members to acquire. Very basic but it totally captures baseline the feel, demonstrating how the greater game will behave.
+
+## Rivers
+
+Rivers have been implemented - no, not tile-bordering rivers, full tile rivers per expected gameplay. Skiff skill is needed first which waterfalls provide. Step into a river, you convert to a skiff, or a wading sprite (this is fun). The hex grid nature of placement makes river land placement a designer consideration of if the unit sprite would appear on land or in water per the river terrainfeature position, so not simply a quick placement. We have to test also because sometimes it's not entirely apparent what the best river placement strategy is - should the tile be water or land?
+
+## Forms
+
+The avatar, bard, and adventurer (generic avatar) aren't limited to being a static unit anymore. We introduce "forms". There are 4 sprites per character. Hitting the "transform to [unit]#" button changes the character sprite and icon. The gameplay purpose is that different forms have different capabilities. For example, in avatar form 1, the avatar can attack and move after attacking. In form 2 healing is doubled. In form 3 he has 15% more strength. In form 4 he can attack twice. Swapping forms is a 0 movement action, so a player can adjust tactics on-the-fly. When movement is used up, forms cannot change until next turn, so one must consider the pros/cons of that form at end of turn. Monsters also have forms so when spawning, so you get variations of seen monsters rather than always the same sprite. They could have different abilities too, atm none do, but if they want and the AI allows the monsters could swap forms on their turn. Monsters are repurposed barbarians.
+
+## Friends
+
+Visiting Iolo's hut enables gaining a bard party member. The villages around Britannia castle current enable gaining an adventurer party member. Since there's no "follow" unit ability the player will control each member individually. If they die, they're dead and gone. They don't have any purpose for the moment except to fight monsters.
+
+## Other
+
+In this first playable version, if the avatar dies, you don't get another so have to start over. Razing your primary camp loses the game. If a keep gets pillaged, you can't get its skill. None of these things are final gameplay, just how things are til gameplay catches up to them. Visibility is a focus, what blocks vis, what can be seen past. Because we have TF layers, and because setting vis height on a TF is apparently additive to the underlying base terrain, we exercise careful control of how vis is handled when blending TF's. A new TF "grasspatch" is being experimented with - it's been a nice visual upgrade to open fields and as a blending layer. Also experimenting with some decors like hill quads, where they can seem like some non-interfering rocks on a tile. Great around mountain areas thus far. Britannia castle grants 'magic carpet' but the unit sprite doesn't show the carpet riding sprite yet so it looks strange being over water and not embarking. Using 'in por' blink to teleport around the screen area is fun.
+
+Overall this total conversion is coming along nicely!!!
+
+# Graphics
+
+
+![](https://raw.githubusercontent.com/hackedpassword/Unciv-Assets/refs/heads/main/Images/Ultima%20V/murky.png)
 
 
 ![](https://raw.githubusercontent.com/hackedpassword/Unciv-Assets/refs/heads/main/Images/Ultima%20V/basemod/west_of_dungeon_shame.png)
