@@ -118,7 +118,7 @@
 	},
 	{
 		"name": "Road",
-		"terrainsCanBeBuiltOn": ["Land"],
+		"terrainsCanBeBuiltOn": ["Land","River"],
 		"turnsToBuild": 4,
 		"techRequired": "Motivation",
 		"uniques": [
