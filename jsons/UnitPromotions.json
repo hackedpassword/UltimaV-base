@@ -1,6 +1,36 @@
 [  // Mostly representative abilities, good for now
 	{
+		"name": "Level 0",
+		"column": 0,
+		"row": 0,
+		"uniques": [
+			"This Promotion is free",
+		],
+	},
+	{
+		"name": "Level 1",
+		"prerequisites": ["Level 0"],
+		"column": 0,
+		"row": 0,
+		"uniques": [
+			"[This Unit] loses the [Level 0] promotion",
+			"[+10] Strength",
+		],
+	},
+	{
+		"name": "Level 2",
+		"prerequisites": ["Level 1"],
+		"column": 0,
+		"row": 0,
+		"uniques": [
+			"[This Unit] loses the [Level 1] promotion",
+			"[+10] Strength",
+		],
+	},
+	{
 		"name": "Moongate travel",
+		//"column": 0,
+		//"row": 0,
 		"uniques": [
 			"Only available <in [Moongate] tiles>",
 			"This Promotion is free",
