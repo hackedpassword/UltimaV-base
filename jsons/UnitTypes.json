@@ -12,6 +12,7 @@
 		"uniques": [
 			"Free [Bard] appears <in [Hut] tiles> <once>",
 			"Free [Adventurer] appears <in [Village] tiles> <once>",
+			"[This Unit] gains the [Level 0] promotion",
 			"[This Unit] gains the [Moongate travel] promotion <in [Moongate] tiles> <upon entering a [Moongate portal] tile>", // <upon turn end>",
 			"[This Unit] gains the [Blink] promotion <upon entering a [Academy] tile>",  // naming
 			"[This Unit] gains the [Focus] promotion <upon entering a [Dungeon] tile>",
