@@ -4,7 +4,7 @@
   */
 
     {
-		"maxXPfromBarbarians": 99999,   // unlimited
+		"maxXPfromBarbarians": 999,   // unlimited, is there an upper limit?
 		"maxGoldTradeOffer": 99999999,  // see https://github.com/yairm210/Unciv/pull/14147
 	}
 ]
