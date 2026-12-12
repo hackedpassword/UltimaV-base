@@ -12,6 +12,7 @@
 		"prerequisites": ["Level 0"],
 		"column": 1,
 		"row": 0,
+		"unitTypes": ["Avatars"],
 		"uniques": [
 			"[This Unit] loses the [Level 0] promotion",
 			"[+10] Strength",
@@ -22,6 +23,7 @@
 		"prerequisites": ["Level 1"],
 		"column": 2,
 		"row": 0,
+		"unitTypes": ["Avatars"],
 		"uniques": [
 			"[This Unit] loses the [Level 1] promotion",
 			"[+10] Strength",
