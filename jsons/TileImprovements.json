@@ -118,7 +118,9 @@
 	},
 	{
 		"name": "Road",
-		"terrainsCanBeBuiltOn": ["Land","River","river/║"],
+		"terrainsCanBeBuiltOn": ["Land",  // Cannot use any water-based terrain, won't work
+			// "river/║","river/⮝ ˭","river/⮟ ‗","river/⮝ ▀","river/⮟ ▄","river/⮝ ╝","river/⮝ ╚","river/⮝ ╔","river/⮝ ╗","river/⮟ ╝","river/⮟ ╚","river/⮟ ╔","river/⮟ ╗","river/⮝ ╦","river/⮟ ╩","river/⮝ ╩","river/⮟ ╦","river/⮝ ╣","river/⮝ ╠","river/⮟ ╣","river/⮟ ╠","river/⮝ ⩓","river/⮟ ⩔","river/⮟ ⩓","river/⮝ ⩔","river/⮝ ▨⋖","river/⮝ ⋗▨","river/⮟ ▨⋖","river/⮟ ⋗▨"
+		],
 		"turnsToBuild": 4,
 		"techRequired": "Motivation",
 		"uniques": [

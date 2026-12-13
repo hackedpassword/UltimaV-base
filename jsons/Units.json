@@ -32,6 +32,21 @@
 			// Unciv bug: transforming before settling first city reveals the entire map. Moving ability to initial form.
 			"Founds a new city <in tiles without [Vegetation]> <once>",  // game requires one unit having settler ability. modify later
 			"Can move after attacking",]				// Each form has its own sprite, making forms visual! Kinda like manual animation too.
+		"civilopediaText": [
+			{
+				"text": "Avatar forms",
+				"header": 1,
+			},
+			{
+				"text":
+"Avatar: Melee, can move after attacking, can set a camp
+Avatar2: Melee, healing effects doubled
+Avatar3: Melee, stronger form
+Avatar4: Melee, additional attack",
+				//"link": "Unit/_",
+			},
+			//{ "separator": true },
+		],
 	},{
 		"name": "Avatar2",  // By swapping forms, the player is choosing character strategy. This takes no M, but matters at EoT.
 		"unitType": "Avatars",
@@ -103,46 +118,84 @@
 		"name": "Bard",
 		"unitType": "Bards",
 		"movement": 2,
-		"strength": 55,
-		"range": 3,
-		"rangedStrength": 85,
+		"strength": 65,
+		"range": 2,
+		"rangedStrength": 120,
 		"cost": 4,
 		"requiredTech": "Summoning",
 		"promotions": [],
-		"attackSound": "metalhit",
+		"attackSound": "crossbow",
 		"uniques": ["Can transform to [Bard2] <for [0] movement>"]
 	},{
 		"name": "Bard2",
 		"unitType": "Bards",
 		"movement": 2,
-		"strength": 55,
+		"strength": 65,
 		"range": 3,
-		"rangedStrength": 85,
-		"attackSound": "metalhit",
+		"rangedStrength": 100,
+		"attackSound": "crossbow",
 		"uniques": ["Can transform to [Bard3] <for [0] movement>",
 			"Will not be displayed in Civilopedia"]
 	},{
 		"name": "Bard3",
 		"unitType": "Bards",
 		"movement": 2,
-		"strength": 55,
-		"range": 3,
-		"rangedStrength": 85,
-		"attackSound": "metalhit",
+		"strength": 65,
+		"range": 4,
+		"rangedStrength": 60,
+		"attackSound": "crossbow",
 		"uniques": ["Can transform to [Bard4] <for [0] movement>",
+			"[+100] Strength <with [30]% chance>",
 			"Will not be displayed in Civilopedia"]
 	},{
-		"name": "Bard4",
+		"name": "Bard4",  // melee form
 		"unitType": "Bards",
 		"movement": 2,
-		"strength": 55,
-		"range": 3,
-		"rangedStrength": 85,
-		"attackSound": "metalhit",
+		"strength": 65,
+		"attackSound": "nonmetalhit",
 		"uniques": ["Can transform to [Bard] <for [0] movement>",
+			"[+15] Strength",
 			"Will not be displayed in Civilopedia"]
 	},
 
+	{
+		"name": "Ranger",
+		"unitType": "Rangers",
+		"movement": 2,
+		"strength": 100,
+		"cost": 4,
+		"requiredTech": "Summoning",
+		"promotions": [],
+		"attackSound": "metalhit",
+		"uniques": ["Can transform to [Ranger2] <for [0] movement>"]
+	},{
+		"name": "Ranger2",
+		"unitType": "Rangers",
+		"movement": 2,
+		"strength": 100,
+		"attackSound": "nonmetalhit",
+		"uniques": ["Can transform to [Ranger3] <for [0] movement>",
+			"Will not be displayed in Civilopedia"]
+	},{
+		"name": "Ranger3",
+		"unitType": "Rangers",
+		"movement": 2,
+		"strength": 90,
+		"rangedStrength": 95,
+		"attackSound": "throw",
+		"uniques": ["Can transform to [Ranger4] <for [0] movement>",
+			"Will not be displayed in Civilopedia"]
+	},{
+		"name": "Ranger4",  // ranged form
+		"unitType": "Rangers",
+		"movement": 2,
+		"strength": 80,
+		"range": 3,
+		"rangedStrength": 85,
+		"attackSound": "arrow",
+		"uniques": ["Can transform to [Ranger] <for [0] movement>",
+			"Will not be displayed in Civilopedia"]
+	},
 
 // NPCs
 
