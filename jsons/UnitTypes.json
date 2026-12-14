@@ -7,6 +7,12 @@
 		]
 	},
 	{
+        "name": "Vehicle",
+        "movementType": "Land",
+        "uniques": [
+        ]
+    },
+	{
 		"name": "Avatars",
 		"movementType": "Land",
 		"uniques": [
