@@ -617,56 +617,57 @@
  ///////  Details  ////////
 //////////////////////////
 
-// Sprites for blends and artistic composition
+// Sprites for blends and artistic composition.
+// The general strategy here is quad-ing a terrain sprite, applying as a no-op TF.
 
 	{ "name":"editor/menu/spacer04","type":"TerrainFeature","unbuildable":true,"uniques":["_Editor_"], }	// Menu spacer
 
 	{
 		"name": "detail/Hills ◰",
 		"type": "TerrainFeature",
-		"occursOn": ["River", "Flatland shoreline", "Flatland", "Desert shoreline", "Desert", "Grassland shoreline", "Grassland"],
+		"occursOn": ["Land", "Water"],  // decided no limit to terrains. Details can occur anywhere. Catch is improvements need occursOn to be present. (this comment to be updated later)
 		"uniques": ["TerrainDetail"],
 	},
 	{
 		"name": "detail/Hills ◳",
 		"type": "TerrainFeature",
-		"occursOn": ["River", "Flatland shoreline", "Flatland", "Desert shoreline", "Desert", "Grassland shoreline", "Grassland"],
+		"occursOn": ["Land", "Water"],
 		"uniques": ["TerrainDetail"],
 	},
 	{
 		"name": "detail/Hills ◱",
 		"type": "TerrainFeature",
-		"occursOn": ["River", "Flatland shoreline", "Flatland", "Desert shoreline", "Desert", "Grassland shoreline", "Grassland"],
+		"occursOn": ["Land", "Water"],
 		"uniques": ["TerrainDetail"],
 	},
 	{
 		"name": "detail/Hills ◲",
 		"type": "TerrainFeature",
-		"occursOn": ["River", "Flatland shoreline", "Flatland", "Desert shoreline", "Desert", "Grassland shoreline", "Grassland"],
+		"occursOn": ["Land", "Water"],
 		"uniques": ["TerrainDetail"],
 	},
 	{
 		"name": "detail/Sand ◰",
 		"type": "TerrainFeature",
-		"occursOn": ["River", "Grassland shoreline", "Grassland", "Flatland shoreline", "Flatland", "Desert shoreline", "Desert"],
+		"occursOn": ["Land", "Water"],
 		"uniques": ["TerrainDetail"],
 	},
 	{
 		"name": "detail/Sand ◳",
 		"type": "TerrainFeature",
-		"occursOn": ["River", "Grassland shoreline", "Grassland", "Flatland shoreline", "Flatland", "Desert shoreline", "Desert"],
+		"occursOn": ["Land", "Water"],
 		"uniques": ["TerrainDetail"],
 	},
 	{
 		"name": "detail/Sand ◱",
 		"type": "TerrainFeature",
-		"occursOn": ["River", "Grassland shoreline", "Grassland", "Flatland shoreline", "Flatland", "Desert shoreline", "Desert"],
+		"occursOn": ["Land", "Water"],
 		"uniques": ["TerrainDetail"],
 	},
 	{
 		"name": "detail/Sand ◲",
 		"type": "TerrainFeature",
-		"occursOn": ["River", "Grassland shoreline", "Grassland", "Flatland shoreline", "Flatland", "Desert shoreline", "Desert"],
+		"occursOn": ["Land", "Water"],
 		"uniques": ["TerrainDetail"],
 	},
 
@@ -687,6 +688,13 @@
 
 	In our hex-squares, we use up⮝/down⮟ prefixes. To achieve the hex-square effect, high/low assets horizontally
 	  link to their opposing vertical adjacency (i.e. high path is seamless to low path).
+		We structure the tile like so:
+		  ------		H=HIGH
+		/HL HC HR\		L=LOW | LEFT
+		\LL LC LR/		C=CENTER
+		  ------
+		That's two rows, high and low, and three columns, left and center and right.
+		Seamless connections use opposite corners, like HR->LL. Center position can be either left or right, or center.
 
 	High or low glyph context: ⮝ ⮟
 		Rivers/paths: ║ ˭ ‗ ╝ ╚ ╔ ╗ ╦ ╩ ╣ ╠
