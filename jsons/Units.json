@@ -74,7 +74,17 @@ Avatar4: Melee, additional attack",
 		"uniques": ["Can transform to [Avatar] <for [0] movement>",
 			"[1] additional attacks per turn",
 			"Will not be displayed in Civilopedia"]
-	},
+	},{
+		"name": "Avatar riding Magic carpet",
+		"unitType": "Vehicle",
+		"movement": 4,
+		"strength": 200,
+		"uniques": ["Can transform to [Avatar] <for [2] movement>",
+			"All tiles cost 1 movement",
+			"May travel on Water tiles without embarking",
+			"Cannot attack",
+			"[+1] Sight",
+	}
 
 	{
 		"name": "Adventurer",
@@ -125,7 +135,9 @@ Avatar4: Melee, additional attack",
 		"requiredTech": "Summoning",
 		"promotions": [],
 		"attackSound": "crossbow",
-		"uniques": ["Can transform to [Bard2] <for [0] movement>"]
+		"uniques": ["Can transform to [Bard2] <for [0] movement>",
+			"Automation is a primary action",
+		"]
 	},{
 		"name": "Bard2",
 		"unitType": "Bards",
