@@ -28,6 +28,7 @@
 		"name": "City center",
 		"terrainsCanBeBuiltOn": ["Land","_Editor_"],  // check if Land is accepted
 		"uniques": [
+			"Free [Apparition] appears <once>",
 			// "Unpillagable", "Irremovable", "Unbuildable",
 			// "Blocks line-of-sight from tiles at same elevation",  // This should be a city center default unique - doesn't work
 										// ..could work if tile becomes hill for example

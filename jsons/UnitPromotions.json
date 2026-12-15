@@ -1,8 +1,24 @@
 [  // Mostly representative abilities, good for now
+
+	{
+		"name": "Status",  // An aggregator status triggerer
+		"column": 0,
+		"row": 0,
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Knights"],
+		"uniques": [
+			"This Promotion is free",
+			"[This Unit] gains the [Level 0] promotion",
+			"[This Unit] gains the [Poisoned] status for [10] turn(s) <in [Swamp] tiles> <with [40]% chance>",
+			"[This Unit] loses the [Poisoned] status <in [Hut] tiles>",  // test scenario
+			"[This Unit] is destroyed <upon losing the [yerded] status>",
+			"[This Unit] gains [20] XP <upon defeating a [Troll] unit>",
+		],
+	},
 	{
 		"name": "Level 0",
-		"column": 0,  // horizontal x-axis
+		"column": 1,  // horizontal x-axis
 		"row": 0,     // vertical y-axis
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Knights"],
 		"uniques": [
 			"This Promotion is free",
 		],
@@ -10,9 +26,9 @@
 	{
 		"name": "Level 1",
 		"prerequisites": ["Level 0"],
-		"column": 1,
+		"column": 2,
 		"row": 0,
-		"unitTypes": ["Avatars"],
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Knights"],
 		"uniques": [
 			"[This Unit] loses the [Level 0] promotion",
 			"[+10] Strength",
@@ -21,9 +37,9 @@
 	{
 		"name": "Level 2",
 		"prerequisites": ["Level 1"],
-		"column": 2,
+		"column": 3,
 		"row": 0,
-		"unitTypes": ["Avatars"],
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Knights"],
 		"uniques": [
 			"[This Unit] loses the [Level 1] promotion",
 			"[+10] Strength",
@@ -49,7 +65,12 @@
 			"[This Unit] is destroyed <upon losing the [yerded] status>",
 		],
 	},
-
+	{
+		"name": "Poisoned",
+		"uniques": [
+			
+		],
+	},
 	{
 		"name": "Skiff",
 		"uniques": [

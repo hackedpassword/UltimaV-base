@@ -528,6 +528,7 @@
 		"occursOn": ["River", "Grassland shoreline", "Grassland"],
 		"uniques": [
 			"Rough terrain", "Vegetation", 
+			"Units ending their turn on this terrain take [3] damage",
 		],
 	},
 
@@ -625,49 +626,49 @@
 	{
 		"name": "detail/Hills ◰",
 		"type": "TerrainFeature",
-		"occursOn": ["Land", "Water"],  // decided no limit to terrains. Details can occur anywhere. Catch is improvements need occursOn to be present. (this comment to be updated later)
+		"occursOn": ["River", "Surf shore", "Surf", "Coast", "Coast shore", "Flatland", "Flatland shoreline", "Desert shoreline", "Desert", "Mountain shoreline", "Mountain", "Grassland shoreline", "Grassland"],
 		"uniques": ["TerrainDetail"],
 	},
 	{
 		"name": "detail/Hills ◳",
 		"type": "TerrainFeature",
-		"occursOn": ["Land", "Water"],
+		"occursOn": ["River", "Surf shore", "Surf", "Coast", "Coast shore", "Flatland", "Flatland shoreline", "Desert shoreline", "Desert", "Mountain shoreline", "Mountain", "Grassland shoreline", "Grassland"],
 		"uniques": ["TerrainDetail"],
 	},
 	{
 		"name": "detail/Hills ◱",
 		"type": "TerrainFeature",
-		"occursOn": ["Land", "Water"],
+		"occursOn": ["River", "Surf shore", "Surf", "Coast", "Coast shore", "Flatland", "Flatland shoreline", "Desert shoreline", "Desert", "Mountain shoreline", "Mountain", "Grassland shoreline", "Grassland"],
 		"uniques": ["TerrainDetail"],
 	},
 	{
 		"name": "detail/Hills ◲",
 		"type": "TerrainFeature",
-		"occursOn": ["Land", "Water"],
+		"occursOn": ["River", "Surf shore", "Surf", "Coast", "Coast shore", "Flatland", "Flatland shoreline", "Desert shoreline", "Desert", "Mountain shoreline", "Mountain", "Grassland shoreline", "Grassland"],
 		"uniques": ["TerrainDetail"],
 	},
 	{
 		"name": "detail/Sand ◰",
 		"type": "TerrainFeature",
-		"occursOn": ["Land", "Water"],
+		"occursOn": ["River", "Surf shore", "Surf", "Coast", "Coast shore", "Flatland", "Flatland shoreline", "Mountain shoreline", "Mountain", "Grassland shoreline", "Grassland", "Desert shoreline", "Desert",],
 		"uniques": ["TerrainDetail"],
 	},
 	{
 		"name": "detail/Sand ◳",
 		"type": "TerrainFeature",
-		"occursOn": ["Land", "Water"],
+		"occursOn": ["River", "Surf shore", "Surf", "Coast", "Coast shore", "Flatland", "Flatland shoreline", "Mountain shoreline", "Mountain", "Grassland shoreline", "Grassland", "Desert shoreline", "Desert",],
 		"uniques": ["TerrainDetail"],
 	},
 	{
 		"name": "detail/Sand ◱",
 		"type": "TerrainFeature",
-		"occursOn": ["Land", "Water"],
+		"occursOn": ["River", "Surf shore", "Surf", "Coast", "Coast shore", "Flatland", "Flatland shoreline", "Mountain shoreline", "Mountain", "Grassland shoreline", "Grassland", "Desert shoreline", "Desert",],
 		"uniques": ["TerrainDetail"],
 	},
 	{
 		"name": "detail/Sand ◲",
 		"type": "TerrainFeature",
-		"occursOn": ["Land", "Water"],
+		"occursOn": ["River", "Surf shore", "Surf", "Coast", "Coast shore", "Flatland", "Flatland shoreline", "Mountain shoreline", "Mountain", "Grassland shoreline", "Grassland", "Desert shoreline", "Desert",],
 		"uniques": ["TerrainDetail"],
 	},
 

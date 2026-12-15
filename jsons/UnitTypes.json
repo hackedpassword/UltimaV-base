@@ -7,23 +7,28 @@
 		]
 	},
 	{
-        "name": "Vehicle",
-        "movementType": "Land",
-        "uniques": [
-        ]
-    },
+		"name": "Vehicle",
+		"movementType": "Land",
+		"uniques": [
+        	]
+	},
 	{
 		"name": "Avatars",
 		"movementType": "Land",
 		"uniques": [
-			"Free [Bard] appears <in [Hut] tiles> <once>",
-			"Free [Adventurer] appears <in [Village] tiles> <once>",
-			"[This Unit] gains the [Level 0] promotion <upon founding a city>",
+			"[+2] Sight",
+			"[This Unit] gains the [Status] promotion",
+			// <upon founding a city> <once>",
 			"[This Unit] gains the [Moongate travel] promotion <in [Moongate] tiles> <upon entering a [Moongate portal] tile>", // <upon turn end>",
 			"[This Unit] gains the [Blink] promotion <upon entering a [Academy] tile>",  // naming
 			"[This Unit] gains the [Focus] promotion <upon entering a [Dungeon] tile>",
 			"[This Unit] gains the [Hero] promotion <upon entering a [Manufactory] tile>",
-			"[+2] Sight",
+
+			"Free [Bard] appears <in [Hut] tiles> <once>",
+			"Free [Adventurer] appears <in [Village] tiles> <once>",
+			"Free [Ranger] appears <in [Hut] tiles> <once>",
+			//"Free [Knight] appears <in [Village] tiles> <once>",
+
 			"Never appears as a Barbarian unit",
 			"Cannot be purchased",
 			"Unbuildable",
@@ -34,6 +39,7 @@
 		"name": "Bards",
 		"movementType": "Land", 
 		"uniques": [
+			"[This Unit] gains the [Status] promotion",
 			"[This Unit] gains the [Open terrain] promotion <upon entering a [Farm] tile>",
 			"Never appears as a Barbarian unit",
 			"Cannot be purchased",
@@ -44,7 +50,18 @@
 		"name": "Rangers",
 		"movementType": "Land", 
 		"uniques": [
-			"[This Unit] gains the [Open terrain] promotion <upon entering a [Farm] tile>",
+			"[This Unit] gains the [Status] promotion",
+			"Double movement in [Forest]",
+			"Never appears as a Barbarian unit",
+			"Cannot be purchased",
+			"Unbuildable",
+		],
+	},
+	{
+		"name": "Knights",
+		"movementType": "Land", 
+		"uniques": [
+			"[This Unit] gains the [Status] promotion",
 			"Never appears as a Barbarian unit",
 			"Cannot be purchased",
 			"Unbuildable",
@@ -54,8 +71,8 @@
 		"name": "Adventurers",
 		"movementType": "Land",
 		"uniques": [
-			"[This Unit] gains the [yerded] status for [5] turn(s)",
-			"[This Unit] is destroyed <upon losing the [yerded] status>",
+			"[This Unit] gains the [Status] promotion",
+			//"[This Unit] gains the [yerded] status for [5] turn(s)",
 			"Double movement in [River]",
 			"Never appears as a Barbarian unit",
 			"Cannot be purchased",
@@ -76,7 +93,7 @@
 		"name": "Trolls",
 		"movementType": "Land",
 		"uniques": [
-			"[This Unit] gains the [yerded] status for [4] turn(s)",  // No monsters are showing up?
+			"[This Unit] gains the [yerded] status for [4] turn(s)",
 			// Let's see if a status is removed then re-added every turn
 			"[This Unit] is destroyed <upon losing the [yerded] status>",
 			"Cannot be purchased",

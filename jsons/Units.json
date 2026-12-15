@@ -9,8 +9,10 @@
 	{
 		"name": "Apparition",
 		"unitType": "Civilian",
-		"movement": 0,
+		"movement": 1,
 		"uniques": [
+			"Can move immediately once bought",
+			"Cannot move",
 			"[This Unit] is destroyed <upon turn end>",
 			"Never appears as a Barbarian unit",
 			"Cannot be purchased",
@@ -131,7 +133,7 @@ Avatar4: Melee, additional attack",
 		"unitType": "Bards",
 		"movement": 2,
 		"strength": 65,
-		"range": 2,
+		"range": 1,
 		"rangedStrength": 120,
 		"cost": 4,
 		"requiredTech": "Summoning",
@@ -145,13 +147,13 @@ Avatar4: Melee, additional attack",
 		"unitType": "Bards",
 		"movement": 2,
 		"strength": 65,
-		"range": 3,
+		"range": 2,
 		"rangedStrength": 100,
 		"attackSound": "crossbow",
 		"uniques": ["Can transform to [Bard3] <for [0] movement>",
 			"Will not be displayed in Civilopedia"]
 	},{
-		"name": "Bard3",
+		"name": "Bard3",  // sniper mode
 		"unitType": "Bards",
 		"movement": 2,
 		"strength": 65,
@@ -159,7 +161,8 @@ Avatar4: Melee, additional attack",
 		"rangedStrength": 60,
 		"attackSound": "crossbow",
 		"uniques": ["Can transform to [Bard4] <for [0] movement>",
-			"[+100] Strength <with [30]% chance>",
+			"Must set up to ranged attack",
+			"[+100] Strength <with [30]% chance>",  // a weak 65 point hit if not
 			"Will not be displayed in Civilopedia"]
 	},{
 		"name": "Bard4",  // melee form
@@ -179,13 +182,13 @@ Avatar4: Melee, additional attack",
 		"strength": 100,
 		"cost": 4,
 		"requiredTech": "Summoning",
-		"promotions": [],
+		"promotions": [Open terrain],
 		"attackSound": "metalhit",
 		"uniques": ["Can transform to [Ranger2] <for [0] movement>"]
 	},{
 		"name": "Ranger2",
 		"unitType": "Rangers",
-		"movement": 2,
+		"movement": 3,  // fast, will become 2 if role switched
 		"strength": 100,
 		"attackSound": "nonmetalhit",
 		"uniques": ["Can transform to [Ranger3] <for [0] movement>",
@@ -194,8 +197,9 @@ Avatar4: Melee, additional attack",
 		"name": "Ranger3",
 		"unitType": "Rangers",
 		"movement": 2,
-		"strength": 90,
-		"rangedStrength": 95,
+		"strength": 100,
+		"range": 1,
+		"rangedStrength": 95,  // ranged form
 		"attackSound": "throw",
 		"uniques": ["Can transform to [Ranger4] <for [0] movement>",
 			"Will not be displayed in Civilopedia"]
@@ -204,12 +208,52 @@ Avatar4: Melee, additional attack",
 		"unitType": "Rangers",
 		"movement": 2,
 		"strength": 80,
-		"range": 3,
+		"range": 2,
 		"rangedStrength": 85,
 		"attackSound": "arrow",
 		"uniques": ["Can transform to [Ranger] <for [0] movement>",
 			"Will not be displayed in Civilopedia"]
 	},
+
+	{
+		"name": "Knight",
+		"unitType": "Knights",
+		"movement": 2,
+		"strength": 130,
+		"cost": 4,
+		"requiredTech": "Summoning",
+		"promotions": [],
+		"attackSound": "metalhit",
+		"uniques": ["Can transform to [Knight2] <for [0] movement>"]
+	},{
+		"name": "Knight2",
+		"unitType": "Knights",
+		"movement": 2,
+		"strength": 130,
+		"attackSound": "metalhit",
+		"uniques": ["Can transform to [Knight3] <for [0] movement>",
+			"Will not be displayed in Civilopedia"]
+	},{
+		"name": "Knight3",
+		"unitType": "Knights",
+		"movement": 2,
+		"strength": 130,
+		"attackSound": "metalhit",
+		"uniques": ["Can transform to [Knight4] <for [0] movement>",
+			"Will not be displayed in Civilopedia"]
+	},{
+		"name": "Knight4",
+		"unitType": "Knights",
+		"movement": 2,
+		"strength": 150,
+		"attackSound": "metalhit",
+		"uniques": ["Can transform to [Knight] <for [0] movement>",
+			"Will not be displayed in Civilopedia"]
+	},
+
+
+
+
 
 // NPCs
 
