@@ -7,16 +7,15 @@
 		"uniques": [],
 	},
 	{
-		"name": "Apparition",
+		"name": "Apparition",  // fancy unit for delivering upgrades/info when built (built=[?] phrasing atm, effort? check og U5 docs)
 		"unitType": "Civilian",
-		"movement": 1,
+		"movement": 8,  // eight potential turn actions
 		"uniques": [
-			"Can move immediately once bought",
+			"Can move immediately once bought",  // we afford turn action(s) but cannot drift tiles
 			"Cannot move",
+			"Free [Bestow virtue] unit appears",  // prep, testing, air unit
 			"[This Unit] is destroyed <upon turn end>",
 			"Never appears as a Barbarian unit",
-			"Cannot be purchased",
-			"Unbuildable",
 		],
 	},
 
@@ -378,6 +377,17 @@ Avatar4: Melee, additional attack",
 			"Self-destructs when attacking",
 			"[-1] HP when healing",
 			"Invisible to non-adjacent units <upon turn end>",
+		],
+	},
+
+// <3 thy modhax
+	{   // this will be an air unit, intended to be transferred to a party member, granting buffs to the carrying unit upon sacrifice
+		"name": "Bestow virtue",
+		"UnitType": "Virtues",
+		"movement": 2,
+		"strength": 1,
+		"uniques": [
+			"",
 		],
 	},
 
