@@ -8,17 +8,18 @@
 		"uniques": [
 			"This Promotion is free",
 			"[This Unit] gains the [Level 0] promotion",
+			"[This Unit] gains the [Moongate travel] promotion <in [Moongate] tiles> <upon entering a [Moongate portal] tile>",
 			"[This Unit] gains the [Poisoned] status for [10] turn(s) <in [Swamp] tiles> <with [40]% chance>",
 			"[This Unit] loses the [Poisoned] status <in [Hut] tiles>",  // test scenario
-			"[This Unit] is destroyed <upon losing the [yerded] status>",
-			"[This Unit] gains [20] XP <upon defeating a [Troll] unit>",
+			"[This Unit] is destroyed <upon losing the [yerded] status>",  // test
+			"[This Unit] gains [20] XP <upon defeating a [Troll] unit>",  // testing
 		],
 	},
 	{
 		"name": "Level 0",
 		"column": 1,  // horizontal x-axis
 		"row": 0,     // vertical y-axis
-		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Knights"],
+		"unitTypes": ["Avatar","Adventurer","Bard","Ranger","Knight"],  // not plural/UnitType, else can be re-acquired w/ form change
 		"uniques": [
 			"This Promotion is free",
 		],
@@ -31,7 +32,7 @@
 		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Knights"],
 		"uniques": [
 			"[This Unit] loses the [Level 0] promotion",
-			"[+10] Strength",
+			"[+5] Strength",
 		],
 	},
 	{
