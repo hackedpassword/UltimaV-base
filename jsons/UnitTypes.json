@@ -19,7 +19,6 @@
 			"[+2] Sight",
 			"[This Unit] gains the [Status] promotion",
 			// <upon founding a city> <once>",
-			"[This Unit] gains the [Moongate travel] promotion <in [Moongate] tiles> <upon entering a [Moongate portal] tile>", // <upon turn end>",
 			"[This Unit] gains the [Blink] promotion <upon entering a [Academy] tile>",  // naming
 			"[This Unit] gains the [Focus] promotion <upon entering a [Dungeon] tile>",
 			"[This Unit] gains the [Hero] promotion <upon entering a [Manufactory] tile>",
