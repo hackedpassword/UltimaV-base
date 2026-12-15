@@ -31,6 +31,7 @@
 		"promotions": [],
 		"attackSound": "metalhit",
 		"uniques": ["Can transform to [Avatar2] <for [0] movement>",	// Innovation: Unit forms. Makes uniques swappable. Noisy, whatever.
+			"Base form",
 			// Unciv bug: transforming before settling first city reveals the entire map. Moving ability to initial form.
 			"Founds a new city <in tiles without [Vegetation]> <once>",  // game requires one unit having settler ability. modify later
 			"Can move after attacking",]				// Each form has its own sprite, making forms visual! Kinda like manual animation too.
@@ -100,7 +101,7 @@ Avatar4: Melee, additional attack",
 		"promotions": [],
 		"attackSound": "metalhit",
 		"uniques": ["Can transform to [Adventurer2] <for [0] movement>", 
-			
+			"Base form",
 		],
 	},{
 		"name": "Adventurer2",
@@ -140,6 +141,7 @@ Avatar4: Melee, additional attack",
 		"promotions": [],
 		"attackSound": "crossbow",
 		"uniques": ["Can transform to [Bard2] <for [0] movement>",
+			"Base form",
 			"Automation is a primary action",
 		]
 	},{
@@ -184,7 +186,9 @@ Avatar4: Melee, additional attack",
 		"requiredTech": "Summoning",
 		"promotions": [Open terrain],
 		"attackSound": "metalhit",
-		"uniques": ["Can transform to [Ranger2] <for [0] movement>"]
+		"uniques": ["Can transform to [Ranger2] <for [0] movement>",
+			"Base form",
+		]
 	},{
 		"name": "Ranger2",
 		"unitType": "Rangers",
@@ -224,7 +228,9 @@ Avatar4: Melee, additional attack",
 		"requiredTech": "Summoning",
 		"promotions": [],
 		"attackSound": "metalhit",
-		"uniques": ["Can transform to [Knight2] <for [0] movement>"]
+		"uniques": ["Can transform to [Knight2] <for [0] movement>",
+			"Base form",
+		]
 	},{
 		"name": "Knight2",
 		"unitType": "Knights",
