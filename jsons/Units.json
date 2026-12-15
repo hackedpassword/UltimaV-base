@@ -20,7 +20,8 @@
 		],
 	},
 
-
+// Avatar block will be our json key-element template format
+	
 	{
 		"name": "Avatar",
 		"unitType": "Avatars",
@@ -34,8 +35,8 @@
 			"Base form",
 			// Unciv bug: transforming before settling first city reveals the entire map. Moving ability to initial form.
 			"Founds a new city <in tiles without [Vegetation]> <once>",  // game requires one unit having settler ability. modify later
-			"Can move after attacking",]				// Each form has its own sprite, making forms visual! Kinda like manual animation too.
-		"civilopediaText": [
+			"Can move after attacking",],				// Each form has its own sprite, making forms visual! Kinda like manual animation too.
+		"civilopediaText": [  // Formatting bulk entries is messy in json to look right in civilopedia
 			{
 				"text": "Avatar forms",
 				"header": 1,
@@ -48,7 +49,7 @@ Avatar3: Melee, stronger form
 Avatar4: Melee, additional attack",
 				//"link": "Unit/_",
 			},
-			//{ "separator": true },
+			//{ "separator": true },  // couple comment hold outs til completion
 		],
 	},{
 		"name": "Avatar2",  // By swapping forms, the player is choosing character strategy. This takes no M, but matters at EoT.
@@ -57,6 +58,7 @@ Avatar4: Melee, additional attack",
 		"strength": 200,
 		"attackSound": "metalhit",
 		"uniques": ["Can transform to [Avatar3] <for [0] movement>",
+			"Alt form",
 			"All healing effects doubled",
 			"Will not be displayed in Civilopedia"],  // We'll list forms in cpedia later
 	},{
@@ -66,6 +68,7 @@ Avatar4: Melee, additional attack",
 		"strength": 200,
 		"attackSound": "metalhit",
 		"uniques": ["Can transform to [Avatar4] <for [0] movement>",
+			"Alt form",
 			"[+15] Strength",
        		"Will not be displayed in Civilopedia"]
 	},{
@@ -75,6 +78,7 @@ Avatar4: Melee, additional attack",
 		"strength": 200,
 		"attackSound": "metalhit",
 		"uniques": ["Can transform to [Avatar] <for [0] movement>",
+			"Alt form",
 			"[1] additional attacks per turn",
 			"Will not be displayed in Civilopedia"]
 	},{
@@ -83,6 +87,7 @@ Avatar4: Melee, additional attack",
 		"movement": 4,
 		"strength": 200,
 		"uniques": ["Can transform to [Avatar] <for [2] movement>",
+			"Alt form",
 			"[This Unit] loses the [Magic carpet] promotion",
 			"All tiles cost 1 movement",
 			"May travel on Water tiles without embarking",
@@ -110,6 +115,7 @@ Avatar4: Melee, additional attack",
 		"strength": 70,
 		"attackSound": "metalhit",
 		"uniques": ["Can transform to [Adventurer3] <for [0] movement>",
+			"Alt form",
 			"Will not be displayed in Civilopedia"]
 	},{
 		"name": "Adventurer3",
@@ -118,6 +124,7 @@ Avatar4: Melee, additional attack",
 		"strength": 70,
 		"attackSound": "metalhit",
 		"uniques": ["Can transform to [Adventurer4] <for [0] movement>",
+			"Alt form",
 			"Will not be displayed in Civilopedia"]
 	},{
 		"name": "Adventurer4",
@@ -126,6 +133,7 @@ Avatar4: Melee, additional attack",
 		"strength": 70,
 		"attackSound": "metalhit",
 		"uniques": ["Can transform to [Adventurer] <for [0] movement>",
+			"Alt form",
 			"Will not be displayed in Civilopedia"]
 	},
 
@@ -153,6 +161,7 @@ Avatar4: Melee, additional attack",
 		"rangedStrength": 100,
 		"attackSound": "crossbow",
 		"uniques": ["Can transform to [Bard3] <for [0] movement>",
+			"Alt form",
 			"Will not be displayed in Civilopedia"]
 	},{
 		"name": "Bard3",  // sniper mode
@@ -163,6 +172,7 @@ Avatar4: Melee, additional attack",
 		"rangedStrength": 60,
 		"attackSound": "crossbow",
 		"uniques": ["Can transform to [Bard4] <for [0] movement>",
+			"Alt form",
 			"Must set up to ranged attack",
 			"[+100] Strength <with [30]% chance>",  // a weak 65 point hit if not
 			"Will not be displayed in Civilopedia"]
@@ -173,6 +183,7 @@ Avatar4: Melee, additional attack",
 		"strength": 65,
 		"attackSound": "nonmetalhit",
 		"uniques": ["Can transform to [Bard] <for [0] movement>",
+			"Alt form",
 			"[+15] Strength",
 			"Will not be displayed in Civilopedia"]
 	},
@@ -196,6 +207,7 @@ Avatar4: Melee, additional attack",
 		"strength": 100,
 		"attackSound": "nonmetalhit",
 		"uniques": ["Can transform to [Ranger3] <for [0] movement>",
+			"Alt form",
 			"Will not be displayed in Civilopedia"]
 	},{
 		"name": "Ranger3",
@@ -206,6 +218,7 @@ Avatar4: Melee, additional attack",
 		"rangedStrength": 95,  // ranged form
 		"attackSound": "throw",
 		"uniques": ["Can transform to [Ranger4] <for [0] movement>",
+			"Alt form",
 			"Will not be displayed in Civilopedia"]
 	},{
 		"name": "Ranger4",  // ranged form
@@ -216,6 +229,7 @@ Avatar4: Melee, additional attack",
 		"rangedStrength": 85,
 		"attackSound": "arrow",
 		"uniques": ["Can transform to [Ranger] <for [0] movement>",
+			"Alt form",
 			"Will not be displayed in Civilopedia"]
 	},
 
@@ -238,6 +252,7 @@ Avatar4: Melee, additional attack",
 		"strength": 130,
 		"attackSound": "metalhit",
 		"uniques": ["Can transform to [Knight3] <for [0] movement>",
+			"Alt form",
 			"Will not be displayed in Civilopedia"]
 	},{
 		"name": "Knight3",
@@ -246,6 +261,7 @@ Avatar4: Melee, additional attack",
 		"strength": 130,
 		"attackSound": "metalhit",
 		"uniques": ["Can transform to [Knight4] <for [0] movement>",
+			"Alt form",
 			"Will not be displayed in Civilopedia"]
 	},{
 		"name": "Knight4",
@@ -254,6 +270,7 @@ Avatar4: Melee, additional attack",
 		"strength": 150,
 		"attackSound": "metalhit",
 		"uniques": ["Can transform to [Knight] <for [0] movement>",
+			"Alt form",
 			"Will not be displayed in Civilopedia"]
 	},
 
