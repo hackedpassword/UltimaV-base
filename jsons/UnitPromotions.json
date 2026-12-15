@@ -19,9 +19,9 @@
 		"name": "Level 0",
 		"column": 1,  // horizontal x-axis
 		"row": 0,     // vertical y-axis
-		"unitTypes": ["Avatar","Adventurer","Bard","Ranger","Knight"],  // not plural/UnitType, else can be re-acquired w/ form change
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Knights"],  // not plural/UnitType, else can be re-acquired w/ form change
 		"uniques": [
-			"This Promotion is free",
+			"This Promotion is free <for [Base form] units>",
 		],
 	},
 	{
