@@ -50,10 +50,6 @@ The Ultima base total conversion mod is in a state of being playable! Enemies sp
 
 Rivers have been implemented - no, not tile-bordering rivers, full tile rivers per expected gameplay. Skiff skill is needed first which waterfalls provide. Step into a river, you convert to a skiff, or a wading sprite (this is fun). The hex grid nature of placement makes river land placement a designer consideration of if the unit sprite would appear on land or in water per the river terrainfeature position, so not simply a quick placement. We have to test also because sometimes it's not entirely apparent what the best river placement strategy is - should the tile be water or land?
 
-## Forms
-
-The avatar, bard, and adventurer (generic avatar) aren't limited to being a static unit anymore. We introduce "forms". There are 4 sprites per character. Hitting the "transform to [unit]#" button changes the character sprite and icon. The gameplay purpose is that different forms have different capabilities. For example, in avatar form 1, the avatar can attack and move after attacking. In form 2 healing is doubled. In form 3 he has 15% more strength. In form 4 he can attack twice. Swapping forms is a 0 movement action, so a player can adjust tactics on-the-fly. When movement is used up, forms cannot change until next turn, so one must consider the pros/cons of that form at end of turn. Monsters also have forms so when spawning, so you get variations of seen monsters rather than always the same sprite. They could have different abilities too, atm none do, but if they want and the AI allows the monsters could swap forms on their turn. Monsters are repurposed barbarians.
-
 ## Friends
 
 Visiting Iolo's hut enables gaining a bard party member. The villages around Britannia castle current enable gaining an adventurer party member. Since there's no "follow" unit ability the player will control each member individually. If they die, they're dead and gone. They don't have any purpose for the moment except to fight monsters.
