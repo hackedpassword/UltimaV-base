@@ -12,7 +12,7 @@
 
 ## Forms
 
-I wanted the ability to utilize the 4 sprite sets of humans and monsters. Since there's no animation ability (or limited? docs say animation is possible..) I had an idea to allow the player to transform (via unique) their characters across that sprite set. This led to some exploration of unit transformation swap behaviors. For monsters this meant world spawns would use variations of sprites - by far increasing perceptive monster variation perception.
+I wanted the ability to utilize the 4 sprite sets of humans and monsters. Since there's no animation ability (or limited? docs say animation is possible..) I had an idea to allow the player to transform (via unique) their characters across that sprite set. This led to some exploration of unit transformation swap behaviors. For monsters this meant world spawns would use variations of sprites - by far increasing monster variation perception.
 
 With party members, I got onboard the concept rather quickly, first because it was fun to switch character appearances. Then I began toying with having different attributes per "form". The gameplay element here cannot be understated, it's revolutionary. Here's a current setup of the Avatar (non committal):
 
