@@ -10,6 +10,26 @@
 
 # Newest updates
 
+## Forms
+
+I wanted the ability to utilize the 4 sprite sets of humans and monsters. Since there's no animation ability (or limited? docs say animation is possible..) I had an idea to allow the player to transform (via unique) their characters across that sprite set. This led to some exploration of unit transformation swap behaviors. For monsters this meant world spawns would use variations of sprites - by far increasing perceptive monster variation perception.
+
+With party members, I got onboard the concept rather quickly, first because it was fun to switch character appearances. Then I began toying with having different attributes per "form". The gameplay element here cannot be understated, it's revolutionary. Here's a current setup of the Avatar (non committal):
+
+Base form: Deft - can move after attacking, can set camp
+2nd form: Power - +15 strength
+3rd form: Medic - double healing
+4th form: Slash - can attack twice
+
+Swapping forms takes 0 movement so one can continuously swap. The trick is, what abilities address the situation at hand, noting actions take movement (M) points? Plus, an attack uses all M, once drained of M, this is the form held until next turn - the player has to consider the consequential effects of landing in a form... is there a debuff that makes them susceptible, vulnerable? In the above/current example, not a lot to consider, it's testing after all.
+
+A character like the Bard has 3 forms of ranged attacks (crossbow!) and one form of melee. Each ranged attack balances range (R) against strength (S). For each R, less S. The final R form is called "sniper", is the weakest S, but with a 30% chance of +100 S, also requiring a Setup action.
+
+The Ranger's 2nd form changes M=2 to M=3. In the same turn starting with a different form, M will be 2 across all forms, ending in 2nd form allows M to be 3 the next turn. If in that next turn the form is swapped without moving, M is now 2 and the buff is lost.
+
+We're not limited to 4 forms. The Avatar currently has a 5th, "Avatar riding Magic carpet". The sprite changes to riding the magic carpet, attributes change - cannot attack, all tiles' M cost is 1, M = 5. There's a debuff for switching back to Avatar 1st form, -2 M, amounting to -1 for the swap action and -2 on the debuff, leaving 0 M. Land wisely!
+
+
 ## Moongate travel, **perfected**
 
 ![](https://raw.githubusercontent.com/hackedpassword/Unciv-Assets/refs/heads/main/Images/Ultima%20V/moongate%20travel.png)
