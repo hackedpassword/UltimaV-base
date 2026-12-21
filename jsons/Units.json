@@ -13,7 +13,7 @@
 		"uniques": [
 			"Can move immediately once bought",  // we afford turn action(s) but cannot drift tiles
 			"Cannot move",
-			"Free [Bestow virtue] unit appears",  // prep, testing, air unit
+			// "Free [Bestow virtue] unit appears",  // prep, testing, air unit
 			"[This Unit] is destroyed <upon turn end>",
 			"Never appears as a Barbarian unit",
 		],
