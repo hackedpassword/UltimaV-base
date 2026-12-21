@@ -380,6 +380,7 @@ Avatar4: Melee, additional attack",
 		],
 	},
 
+/*
 // <3 thy modhax
 	{   // this will be an air unit, intended to be transferred to a party member, granting buffs to the carrying unit upon sacrifice
 		"name": "Bestow virtue",
@@ -391,5 +392,5 @@ Avatar4: Melee, additional attack",
 		],
 	},
 
-
+*/
 ]
