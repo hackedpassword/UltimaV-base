@@ -100,11 +100,12 @@ Avatar4: Melee, additional attack",
 		"unitType": "Air Unit",
 		"movement": 1,
 		"strength": 200,
-		"uniques": ["Can transform to [Avatar] <in tiles adjacent to [Grassland] tiles> <for all movement>",
+		"uniques": ["[This Unit] loses [2] movement <upon entering a [Water] tile>",
+			"Can transform to [Avatar] <in tiles adjacent to [Grassland] tiles> <for all movement>",
 			"Alt form",
 		],
-	},{
-		"name": "Disembark",
+	/*},{
+		"name": "Disembark",  // not needed, commenting for now
 		"unitType": "non Unit",
 		"movement": 1,
 		"strength": 200,
@@ -112,9 +113,24 @@ Avatar4: Melee, additional attack",
 			"Alt form",
 			"[This Unit] gains the [Land ho] promotion <when number of [Carried [Air Unit] units] is more than [0]>",
 			"[This Unit] is destroyed <upon losing the [Land ho] promotion> <when number of [Carried [Air Unit] units] is less than [1]>",
-		],
+		],*/
 	},
 
+		/* Galley is a real piece of work. We do numerous movement(M) changes depending on several circumstances, noting M is notoriously static. Basically set and leave it. Not today!
+			How to get: Visit a Dock, the ship will automatically appear. Works for now.
+		   We're using true embarking (land <-> air unit transforming), which follows the OG style of ocean embarking. This technique is a real treat being able to ship units around.
+		   Our ship changes M per water terrain, but can only actively lose M, while gaining active M is applied at start of turn. When disembarking, the ship should not be a freely
+		     active unit, so we end the ships' M when arriving at a shore, party members disembark. The ship stays in place, no attacking either. 
+		   Members can embark but need to start their turn next to the ship to enter with ship getting M to cast off. Members start with M as carried units but lose M upon movement. This is so
+		     the ship can end the turn then allow disembarking. We use two uniques to change M due to timing and conditional uses that make either unique able to work. The countable conditional
+		     adds more behavioral considerations.
+		   The present iteration works for only one member, Avatar. Allowing all party members aboard changes the dynamics again, will make that later.
+		   It's still buggy! Ship can get stuck at sea if moved away from land. The challenge here is changing M upon embark, and having M at the right cast off time.
+		   Noting:
+			Finding oneself on an island and the ship sinks, you're marooned! Solution tbd. 
+			If we use the same carrying tech to have all party members contained by Avatar, will the whole party transfer to the ship??
+			If your ship is sunk with you on it, you drown. Transform to skiff upon defeat?
+		*/
 	{
 		"name": "Galley",
 		"unitType": "Sea Vehicle",
@@ -123,8 +139,17 @@ Avatar4: Melee, additional attack",
 		"range": 2,
 		"rangedStrength": 120,
 		"uniques": ["Can carry [1] [Air Unit] units",
+			"[-1] Movement <upon turn start>",  // base M is forced to 3
+			"[+1] Movement <when adjacent to a [Player] unit> <upon turn start>",  // movement can be manipulated with 'upon' as that seems to apply at fixed game states
+			"[This Unit] loses [1] movement <when number of [Carried [Air Unit] units] is equal to [0]> <upon turn start>",  // this unique allows the carried counter conditional against movement (crashes with [#] Movement)
+			"[This Unit] loses [1] movement <in tiles adjacent to [Grassland] tiles> <when number of [Carried [Air Unit] units] is more than [0]> <upon turn start>",  // upon turn start also implies upon spawn
+			"[-1] Movement <upon entering a [Coast] tile>",
+			"[+1] Movement <in [Surf] tiles> <upon turn start>",
+			"[+2] Movement <in [Ocean] tiles> <upon turn start>",
+			"Cannot attack <when number of [Carried [Air Unit] units] is less than [1]>",
 			"[This Unit] gains the [Manifest] status for [2] turn(s)",
 			"[+1] Sight",
+			"[-1] Sight <in [Rough Ocean] tiles> <upon turn start>",
 		],
 	}
 
@@ -430,6 +455,20 @@ Avatar4: Melee, additional attack",
 			"Destroys tile improvements when attacking",
 		],
 	},
+	{
+		"name": "Shadowlord",
+		"unitType": "Monster",
+		"uniqueTo": "Barbarians",
+		"movement": 1,
+		"strength": 500,
+		"range": 2,
+		"rangedStrength": 175,
+		"uniques": [
+			"When defeating a [Player] unit, earn [0] Gold and recruit it",
+		],
+	},
+
+
 
 
 // Monsters - water

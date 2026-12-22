@@ -27,7 +27,7 @@
 		"name": "Avatars",
 		"movementType": "Land",
 		"uniques": ["[This Unit] gains the [Init party member] promotion",
-
+			"Player",
 			"[+2] Sight",
 
 			"[This Unit] gains the [Spells] promotion",	// this section for UnitType-specific promo groups
@@ -38,6 +38,7 @@
 			"[This Unit] gains the [Hero] promotion <upon entering a [Manufactory] tile>",
 
 			"[This Unit] loses the [Boarding galley] promotion <in tiles not adjacent to [Grassland] tiles>",
+			"Transfer Movement to [Galley] <for [0] movement>",
 
 			"Never appears as a Barbarian unit",
 			"Cannot be purchased",
@@ -49,6 +50,7 @@
 		"name": "Bards",
 		"movementType": "Land", 
 		"uniques": ["[This Unit] gains the [Init party member] promotion",
+			"Player",
 			"[This Unit] gains the [Status] promotion",
 			"[This Unit] gains the [Open terrain] promotion <upon entering a [Farm] tile>",
 			"Never appears as a Barbarian unit",
@@ -60,6 +62,7 @@
 		"name": "Rangers",
 		"movementType": "Land", 
 		"uniques": ["[This Unit] gains the [Init party member] promotion",
+			"Player",
 			"[This Unit] gains the [Status] promotion",
 			"Double movement in [Forest]",
 			"Never appears as a Barbarian unit",
@@ -71,6 +74,7 @@
 		"name": "Wizards",
 		"movementType": "Land", 
 		"uniques": ["[This Unit] gains the [Init party member] promotion",
+			"Player",
 			"[This Unit] gains the [Status] promotion",
 			"Never appears as a Barbarian unit",
 			"Cannot be purchased",
@@ -81,6 +85,7 @@
 		"name": "Adventurers",
 		"movementType": "Land",
 		"uniques": ["[This Unit] gains the [Init party member] promotion",
+			"Player",
 			"[This Unit] gains the [Status] promotion",
 			//"[This Unit] gains the [yerded] status for [5] turn(s)",
 			"Double movement in [River]",

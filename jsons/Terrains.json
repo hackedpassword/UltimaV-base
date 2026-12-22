@@ -95,11 +95,13 @@
 	{
 		"name": "River",
 		"type": "Water",
-		"food": 0,
+		"food": 0,  // food, gold, etc to be repurposed
         	"gold": 0,
 		"movementCost": 1,
-		"uniques": ["Has an elevation of [0] for visibility calculations"],
-		"RGB": [0, 0, 170]
+		"uniques": ["Has an elevation of [0] for visibility calculations",  // lower than land
+			"Water",
+		],
+		"RGB": [0, 0, 170]  // make sure RGB's are set for newgame/minimap preview
 	},
 	{
 		"name": "Grassland",  // tl;dr entities are not populated yet, focusing on map dev
@@ -116,8 +118,8 @@
 		"food": 0,
         	"gold": 0,
 		"movementCost": 1,
-		"uniques": [
-			"Has an elevation of [0] for visibility calculations",  // low land or beach type terrain occurring at/near water
+		"uniques": ["Has an elevation of [0] for visibility calculations",  // low land or beach type terrain occurring at/near water
+			"Grassland",
 			"Blocks line-of-sight from tiles at same elevation",
 		],
 		"RGB": [0, 170, 0]
@@ -139,9 +141,9 @@
 		"food": 0,
         	"gold": 0,
 		"movementCost": 1,
-		"uniques": [
-			"Has an elevation of [0] for visibility calculations",
+		"uniques": ["Has an elevation of [0] for visibility calculations",
 			"Blocks line-of-sight from tiles at same elevation",
+			"Flatland",  // tag this terrain for inherent associate terrain behavior and filter refs
 		],
 		"RGB": [170, 85, 0]
 	},
@@ -160,9 +162,9 @@
 		"food": 0,
         	"gold": 0,
 		"movementCost": 1,
-		"uniques": [
-			"Has an elevation of [0] for visibility calculations",
+		"uniques": ["Has an elevation of [0] for visibility calculations",
 			"Blocks line-of-sight from tiles at same elevation",
+			"Desert",
 		],
 		"RGB": [255, 255, 85]
 	},
@@ -172,7 +174,9 @@
 		"food": 0,
 		"gold": 0,
 		"movementCost": 1,
-		"uniques": ["Has an elevation of [0] for visibility calculations"],
+		"uniques": ["Has an elevation of [0] for visibility calculations",  // lower than land
+			"Water",
+		],
 		"RGB": [85, 255, 255]
 	},
 	{
@@ -181,7 +185,8 @@
 		"food": 0,
         	"gold": 0,
 		"movementCost": 1,
-		"uniques": ["Coast","Coastal Water","Has an elevation of [0] for visibility calculations"],
+		"uniques": ["Has an elevation of [0] for visibility calculations",
+			"Coast","Coastal Water","Water"],
 		"RGB": [85, 255, 255]
 	},
 	{
@@ -190,9 +195,8 @@
 		"food": 0,
 		"gold": 0,
 		"movementCost": 1,
-		"uniques": [
-			"Has an elevation of [0] for visibility calculations",
-			"Blocks line-of-sight from tiles at same elevation",
+		"uniques": ["Has an elevation of [1] for visibility calculations",
+			"Water",
 		],
 		"RGB": [85, 85, 255]
 	},
@@ -202,7 +206,8 @@
 		"food": 0,
 		"gold": 0,
 		"movementCost": 1,
-		"uniques": ["Has an elevation of [1] for visibility calculations"],
+		"uniques": ["Has an elevation of [1] for visibility calculations",
+			"Surf","Water"],
 		"RGB": [85, 85, 255]
 	},
 	{
@@ -211,9 +216,8 @@
 		"food": 0,
 		"gold": 0,
 		"movementCost": 1,
-		"uniques": [
-			"Has an elevation of [1] for visibility calculations",
-			"Blocks line-of-sight from tiles at same elevation",
+		"uniques": ["Has an elevation of [2] for visibility calculations",
+			"Water",
 		],
 		"RGB": [0, 0, 170]
 	},
@@ -223,10 +227,13 @@
 		"food": 0,
 		"gold": 0,
 		"movementCost": 2,
-		"uniques": [
-			"Has an elevation of [2] for visibility calculations",
+		"uniques": ["Has an elevation of [2] for visibility calculations",
+			"Blocks line-of-sight from tiles at same elevation",
+			"Rough terrain",
+			"Ocean",
+			"Water",
 		],
-		"RGB": [85, 85, 255]
+		"RGB": [0, 0, 255]
 	},
 	{
 		"name": "Mountain",
@@ -234,14 +241,12 @@
 		"movementCost": 3,
 		"defenceBonus": 0.5,
 	        "impassable": true,  // unless unit has grapple gear/promotion
-		"uniques": [
-			"Rough terrain",
-			"Has an elevation of [3] for visibility calculations",
+		"uniques": ["Has an elevation of [3] for visibility calculations",
 			"Blocks line-of-sight from tiles at same elevation",
-			"Has an elevation of [2] for visibility calculations",
+			"Has an elevation of [2] for visibility calculations",  // testing vis multi-effect
+			"Rough terrain",
 			"Considered [Undesirable] when determining start locations",
 			//"Units ending their turn on this terrain take [50] damage <with [80]% chance>", // to be modded per grapple gear
-			//"[-2 Gold] <in [River] tiles>",  // turn down resource noise
 		],
 		"RGB": [85, 85, 85]
 	},
@@ -251,13 +256,12 @@
 		"movementCost": 3,
 		"defenceBonus": 0.5,
 	        "impassable": true, 
-		"uniques": [
-			"Rough terrain",
-			"Has an elevation of [2] for visibility calculations",
+		"uniques": ["Has an elevation of [2] for visibility calculations",
 			"Blocks line-of-sight from tiles at same elevation",
+			"Mountain",
+			"Rough terrain",			
 			"Considered [Undesirable] when determining start locations",
 			//"Units ending their turn on this terrain take [50] damage <with [80]% chance>", // to be modded per grapple gear
-			//"[-2 Gold] <in [River] tiles>",  // turn down resource noise
 		],
 		"RGB": [85, 85, 85]
 	},
@@ -265,28 +269,17 @@
 		"name": "Sacred Ground",
 		"type": "Land",
 		"movementCost": 3,
-		"uniques": ["Has an elevation of [1] for visibility calculations"],
+		"uniques": ["Has an elevation of [1] for visibility calculations",
+			"Flatland"],
 		"RGB": [255,255,255]
 	},
 	{
 		"name": "Cursed Ground",
 		"type": "Land",
 		"movementCost": 3,
-		"uniques": ["Has an elevation of [1] for visibility calculations"],
+		"uniques": ["Has an elevation of [1] for visibility calculations",
+			"Flatland","Swamp"],
 		"RGB": [170, 0, 0]
-	},
-
-	{
-		"name": "River",
-		"type": "Water",
-		"food": 0,
-        	"gold": 0,
-		"movementCost": 1,
-		"uniques": [
-			"Fresh water",
-			"Has an elevation of [0] for visibility calculations",
-		],
-		"RGB": [85, 85, 255]
 	},
 
 
