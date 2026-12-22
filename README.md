@@ -10,17 +10,23 @@
 
 # Newest updates
 
+## True embarkment
+
+Standing near a ship -> embark player to the ship -> sail around -> go to some shore -> disembark player. Ship remains at the ready.
+
+Working version posted. Extraneous parts still present, behaviors to account for yet. Another stunning feature made functional in Unciv!
+
 ## Forms
 
 I wanted the ability to utilize the 4 sprite sets of humans and monsters. Since there's no animation ability (or limited? docs say animation is possible..) I had an idea to allow the player to transform (via unique) their characters across that sprite set. This led to some exploration of unit transformation swap behaviors. For monsters this meant world spawns would use variations of sprites - by far increasing monster variation perception.
 
 With party members, I got onboard the concept rather quickly, first because it was fun to switch character appearances. Then I began toying with having different attributes per "form". The gameplay element here cannot be understated, it's revolutionary. Here's a current setup of the Avatar (non committal):
-
+```
 Base form: Deft - can move after attacking, can set camp
 2nd form: Power - +15 strength
 3rd form: Medic - double healing
 4th form: Slash - can attack twice
-
+```
 Swapping forms takes 0 movement so one can continuously swap. The trick is, what abilities address the situation at hand, noting actions take movement (M) points? Plus, an attack uses all M, once drained of M, this is the form held until next turn - the player has to consider the consequential effects of landing in a form... is there a debuff that makes them susceptible, vulnerable? In the above/current example, not a lot to consider, it's testing after all.
 
 A character like the Bard has 3 forms of ranged attacks (crossbow!) and one form of melee. Each ranged attack balances range (R) against strength (S). For each R, less S. The final R form is called "sniper", is the weakest S, but with a 30% chance of +100 S, also requiring a Setup action.
@@ -62,6 +68,7 @@ Overall this total conversion is coming along nicely!!!
 
 # Graphics
 
+Here are a couple of examples of recent mapdev snapshots. These aren't final.
 
 ![](https://raw.githubusercontent.com/hackedpassword/Unciv-Assets/refs/heads/main/Images/Ultima%20V/murky.png)
 
