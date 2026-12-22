@@ -68,6 +68,7 @@ Overall this total conversion is coming along nicely!!!
 
 # Graphics
 
+Here are a couple of examples of recent mapdev snapshots. These aren't final.
 
 ![](https://raw.githubusercontent.com/hackedpassword/Unciv-Assets/refs/heads/main/Images/Ultima%20V/murky.png)
 
