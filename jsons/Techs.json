@@ -2,7 +2,7 @@
 
 	{
 		"columnNumber": 0,
-		"era": "Enlightenment",
+		"era": "Arrival",
 		"techCost": 1,
 		"buildingCost": 1,
 		"wonderCost": 1,
@@ -20,16 +20,48 @@
 	},
 	{
 		"columnNumber": 1,
-		"era": "Enlightenment",
-		"techCost": 1,
-		"buildingCost": 1,
-		"wonderCost": 1,
+		"era": "Arrival",
+		"techCost": 2,
+		"buildingCost": 2,
+		"wonderCost": 2,
 		"techs": [
 			{
 				"name": "Motivation",
 				"cost": 1,
 				"row": 1,
 				"prerequisites": ["Summoning"],
+				"uniques": ["Enables embarkation for land units"],
+			},
+		],
+	},
+	{
+		"columnNumber": 2,
+		"era": "Level 0 Discipline",
+		"techCost": 2,
+		"buildingCost": 2,
+		"wonderCost": 2,
+		"techs": [
+			{
+				"name": "Concept Level 0",
+				"cost": 1,
+				"row": 1,
+				"prerequisites": ["Motivation"],
+				"uniques": ["Enables embarkation for land units"],
+			},
+		],
+	},
+	{
+		"columnNumber": 3,
+		"era": "Level 1 Discipline",
+		"techCost": 2,
+		"buildingCost": 2,
+		"wonderCost": 2,
+		"techs": [
+			{
+				"name": "Concept Level 1",
+				"cost": 1,
+				"row": 1,
+				"prerequisites": ["Concept Level 0"],
 				"uniques": ["Enables embarkation for land units"],
 			},
 		],
