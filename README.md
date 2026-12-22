@@ -10,6 +10,12 @@
 
 # Newest updates
 
+## True embarkment
+
+Standing near a ship -> embark player to the ship -> sail around -> go to some shore -> disembark player. Ship remains at the ready.
+
+Working version posted. Extraneous parts still present, behaviors to account for yet. Another stunning feature made functional in Unciv!
+
 ## Forms
 
 I wanted the ability to utilize the 4 sprite sets of humans and monsters. Since there's no animation ability (or limited? docs say animation is possible..) I had an idea to allow the player to transform (via unique) their characters across that sprite set. This led to some exploration of unit transformation swap behaviors. For monsters this meant world spawns would use variations of sprites - by far increasing monster variation perception.
