@@ -13,20 +13,31 @@
         	]
 	},
 	{
+		"name": "Sea Vehicle",
+		"movementType": "Water",
+		"uniques": [
+			"May heal outside of friendly territory <in [Dock] tiles>",
+			"[15] HP when healing <in [Dock] tiles>",
+        	]
+	},
+
+
+// Party members
+	{
 		"name": "Avatars",
 		"movementType": "Land",
-		"uniques": [
+		"uniques": ["[This Unit] gains the [Init party member] promotion",
+
 			"[+2] Sight",
-			"[This Unit] gains the [Status] promotion",
-			// <upon founding a city> <once>",
-			"[This Unit] gains the [Blink] promotion <upon entering a [Academy] tile>",  // naming
+
+			"[This Unit] gains the [Spells] promotion",	// this section for UnitType-specific promo groups
+			"[This Unit] gains the [Recruitment] promotion",
+
+			"[This Unit] gains the [Blink] promotion <upon entering a [Academy] tile>",  // promo test shunts
 			"[This Unit] gains the [Focus] promotion <upon entering a [Dungeon] tile>",
 			"[This Unit] gains the [Hero] promotion <upon entering a [Manufactory] tile>",
 
-			"Free [Bard] appears <in [Hut] tiles> <once>",
-			"Free [Adventurer] appears <in [Village] tiles> <once>",
-			"Free [Ranger] appears <in [Hut] tiles> <once>",
-			//"Free [Knight] appears <in [Village] tiles> <once>",
+			"[This Unit] loses the [Boarding galley] promotion <in tiles not adjacent to [Grassland] tiles>",
 
 			"Never appears as a Barbarian unit",
 			"Cannot be purchased",
@@ -37,7 +48,7 @@
 	{
 		"name": "Bards",
 		"movementType": "Land", 
-		"uniques": [
+		"uniques": ["[This Unit] gains the [Init party member] promotion",
 			"[This Unit] gains the [Status] promotion",
 			"[This Unit] gains the [Open terrain] promotion <upon entering a [Farm] tile>",
 			"Never appears as a Barbarian unit",
@@ -48,7 +59,7 @@
 	{
 		"name": "Rangers",
 		"movementType": "Land", 
-		"uniques": [
+		"uniques": ["[This Unit] gains the [Init party member] promotion",
 			"[This Unit] gains the [Status] promotion",
 			"Double movement in [Forest]",
 			"Never appears as a Barbarian unit",
@@ -57,9 +68,9 @@
 		],
 	},
 	{
-		"name": "Knights",
+		"name": "Wizards",
 		"movementType": "Land", 
-		"uniques": [
+		"uniques": ["[This Unit] gains the [Init party member] promotion",
 			"[This Unit] gains the [Status] promotion",
 			"Never appears as a Barbarian unit",
 			"Cannot be purchased",
@@ -69,7 +80,7 @@
 	{
 		"name": "Adventurers",
 		"movementType": "Land",
-		"uniques": [
+		"uniques": ["[This Unit] gains the [Init party member] promotion",
 			"[This Unit] gains the [Status] promotion",
 			//"[This Unit] gains the [yerded] status for [5] turn(s)",
 			"Double movement in [River]",
@@ -79,13 +90,25 @@
 		],
 		"attackSound": "metalhit"
 	},
-	{	// generic class
+
+
+// Enemies
+	{
 		"name": "Monster",
 		"movementType": "Land",
 		"uniques": [
 			"Cannot be purchased",
 			//"Unbuildable",  // Activate to turn off monster spawns
 			"Double movement in [Woods]",
+		]
+	},
+	{
+		"name": "Sea Monster",
+		"movementType": "Water",
+		"uniques": [
+			"Cannot be purchased",
+			//"Unbuildable",  // Activate to turn off monster spawns
+			"Double movement in [Rough Ocean]",
 		]
 	},
 	{
@@ -103,6 +126,27 @@
 	{
 		"name": "non Unit",
 		"movementType": "Land", 
+		"uniques": [
+			"Never appears as a Barbarian unit",
+			"Cannot be purchased",
+			"Unbuildable",
+		]
+	},
+	{
+		"name": "Air Unit",
+		"movementType": "Air",
+		"uniques": [
+			"Never appears as a Barbarian unit",
+			"Cannot be purchased",
+			"Unbuildable",
+		]
+	},
+
+
+// These units are to be carried and sacrificed to gain buffs
+	{
+		"name": "Virtues",
+		"movementType": "Air", 
 		"uniques": [
 			"Never appears as a Barbarian unit",
 			"Cannot be purchased",

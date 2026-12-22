@@ -1,55 +1,238 @@
 [  // Mostly representative abilities, good for now
 
+/* Promo positioning map
+
+C Row->
+_ _____
+0|[0-9:..]		 [10:Init party member]
+  {0-9:Active status(s)} {10+:temp promos} 
+
+1|[0:Level 0] [1:Level 1] [2:Level 2] [3:Level 3] [4:Level 4] [5:Level 5] [6:Level 6] [7:Level 7] [8:Level 8]
+  {0-8:Levels}
+
+2|[0:Status] [1:Skills] [2:Equipment] [3:Items] [4:Actions] [5:Spells] [6:Recruitment]
+  {0-4:Default assignments}				    {5+:Specific assignments}
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+*/
+
+
+//// Promo groups ////
+// These promos encapsulate a variety of promos that will be applied and removed at distinctive times. Some are perm,
+// some are temp, some are persistent. Rather than having a long messy noisy list of promo-type lines in say the unit
+// block, we can neatly distribute promos according to attributes. There is a hierchy of groups. 
+	
+	{	// We'll never see this promo, it fires and removes itself
+		// Promo macro assignment of initial attributes
+		"name": "Init party member",
+		"column": 0,	// down y-axis
+		"row": 10,	// across x-axis
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"uniques": ["Only available <for units with [Init party member]>",
+			"Only available <for [Base form] units>"
+			"This Promotion is free <for [Base form] units>",
+			"[This Unit] gains the [Status] promotion",
+			"[This Unit] gains the [Skills] promotion",
+			"[This Unit] gains the [Equipment] promotion",
+			"[This Unit] gains the [Items] promotion",
+			"[This Unit] loses the [Init party member] promotion",
+		],
+	}
+
 	{
 		"name": "Status",  // An aggregator status triggerer
-		"column": 0,
+		"column": 2,
 		"row": 0,
-		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Knights"],
-		"uniques": [
-			"This Promotion is free",
-			"[This Unit] gains the [Level 0] promotion",
-			"[This Unit] gains the [Moongate travel] promotion <in [Moongate] tiles> <upon entering a [Moongate portal] tile>",
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"uniques": ["This Promotion is free",
 			"[This Unit] gains the [Poisoned] status for [10] turn(s) <in [Swamp] tiles> <with [40]% chance>",
 			"[This Unit] loses the [Poisoned] status <in [Hut] tiles>",  // test scenario
 			"[This Unit] is destroyed <upon losing the [yerded] status>",  // test
+ 	],
+	},{
+		"name": "Skills",
+		"prerequisites": ["Status"],
+		"column": 2,
+		"row": 1,
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"uniques": ["This Promotion is free",
+		],
+	},{
+		"name": "Equipment",
+		"prerequisites": ["Skills"],
+		"column": 2,
+		"row": 2,
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"uniques": ["This Promotion is free",
+		],
+	},{
+		"name": "Items",
+		"prerequisites": ["Equipment"],
+		"column": 2,
+		"row": 3,
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"uniques": ["This Promotion is free",
+		],
+	},{
+		"name": "Actions",
+		"prerequisites": ["Items"],
+		"column": 2,
+		"row": 4,
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"uniques": ["This Promotion is free",
+			"[This Unit] gains the [Moongate travel] promotion <in [Moongate] tiles> <upon entering a [Moongate portal] tile>",
 			"[This Unit] gains [20] XP <upon defeating a [Troll] unit>",  // testing
 		],
 	},
+
+
+//// Specific promo groups ////
+	{
+		"name": "Recruitment",
+		"prerequisites": ["Actions"],
+		"column": 2,
+		"row": 5,
+		"unitTypes": ["Avatars"],
+		"uniques": ["This Promotion is free",
+			"Free [Bard] appears <in [Hut] tiles> <once>",  // appearance shunt
+			"Free [Adventurer] appears <in [Village] tiles> <once>",
+			"Free [Ranger] appears <in [Hut] tiles> <once>",
+			//"Free [Knight] appears <in [Village] tiles> <once>",
+		],
+	},
+	{
+		"name": "Spells",
+		"prerequisites": ["Actions"],
+		"column": 2,
+		"row": 6,
+		"unitTypes": ["Avatars","Wizards"],  // tbd
+		"uniques": ["This Promotion is free",
+			"Free [Bard] appears <in [Hut] tiles> <once>",  // appearance shunt
+			"Free [Adventurer] appears <in [Village] tiles> <once>",
+			"Free [Ranger] appears <in [Hut] tiles> <once>",
+			//"Free [Knight] appears <in [Village] tiles> <once>",
+		],
+	},
+
+
+//// Levels ////
 	{
 		"name": "Level 0",
-		"column": 1,  // horizontal x-axis
-		"row": 0,     // vertical y-axis
-		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Knights"],  // not plural/UnitType, else can be re-acquired w/ form change
-		"uniques": [
+		"column": 1,
+		"row": 0,
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"uniques": ["Only available <for units with [Level 0]>",
 			"This Promotion is free <for [Base form] units>",
+			"Unavailable <for [Alt form] units>",
+			"Only available <starting from the [Level 0 Discipline]>",
+			"[This Unit] gains the [Level 1] promotion <when adjacent to a [Apparition] unit> <starting from the [Level 0 Discipline]>",
 		],
-	},
-	{
+	},{
 		"name": "Level 1",
 		"prerequisites": ["Level 0"],
-		"column": 2,
-		"row": 0,
-		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Knights"],
-		"uniques": [
+		"column": 1,
+		"row": 1,
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"uniques": ["Only available <for units with [Level 1]>",
+			"Not shown on world screen <for units without [Level 1]>",
+			"This Promotion is free <when adjacent to a [Apparition] unit> <for units with [Level 0]>",
 			"[This Unit] loses the [Level 0] promotion",
+			"Unavailable <for units with [Level 0]>",
+			"Unavailable <for units with [Level 2]>",
+			"[This Unit] gains the [Level 2] promotion <when adjacent to a [Apparition] unit> <starting from the [Level 1 Discipline]>",
 			"[+5] Strength",
 		],
-	},
-	{
+	},{
 		"name": "Level 2",
 		"prerequisites": ["Level 1"],
-		"column": 3,
-		"row": 0,
-		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Knights"],
-		"uniques": [
+		"column": 1,
+		"row": 2,
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"uniques": ["Only available <for units with [Level 0]>",
+			"This Promotion is free <when adjacent to a [Apparition] unit> <for units with [Level 1]>",
+			"[This Unit] loses the [Level 1] promotion",
+			"[This Unit] gains the [Level 3] promotion <when adjacent to a [Apparition] unit> <starting from the [Level 2 Discipline]>",
+			"[+10] Strength",
+		],
+	},{
+		"name": "Level 3",
+		"prerequisites": ["Level 2"],
+		"column": 1,
+		"row": 3,
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"uniques": ["Only available <for units with [Level 3]>",
+			"[This Unit] loses the [Level 1] promotion",
+			"[+10] Strength",
+		],
+	},{
+		"name": "Level 4",
+		"prerequisites": ["Level 3"],
+		"column": 1,
+		"row": 4,
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"uniques": ["Only available <for units with [Level 4]>",
+			"[This Unit] loses the [Level 1] promotion",
+			"[+10] Strength",
+		],
+	},{
+		"name": "Level 5",
+		"prerequisites": ["Level 4"],
+		"column": 1,
+		"row": 5,
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"uniques": ["Only available <for units with [Level 5]>",
+			"[This Unit] loses the [Level 1] promotion",
+			"[+10] Strength",
+		],
+	},{
+		"name": "Level 6",
+		"prerequisites": ["Level 5"],
+		"column": 1,
+		"row": 6,
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"uniques": ["Only available <for units with [Level 6]>",
+			"[This Unit] loses the [Level 1] promotion",
+			"[+10] Strength",
+		],
+	},{
+		"name": "Level 7",
+		"prerequisites": ["Level 6"],
+		"column": 1,
+		"row": 7,
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"uniques": ["Only available <for units with [Level 7]>",
+			"[This Unit] loses the [Level 1] promotion",
+			"[+10] Strength",
+		],
+	},{
+		"name": "Level 8",
+		"prerequisites": ["Level 7"],
+		"column": 1,
+		"row": 8,
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"uniques": ["Only available <for units with [Level 8]>",
 			"[This Unit] loses the [Level 1] promotion",
 			"[+10] Strength",
 		],
 	},
+
+
+//// Actions promo group ////
 	{
 		"name": "Moongate travel",
-		//"column": 0,
-		//"row": 0,
+		"column": 8,
+		"row": 0,
 		"uniques": [
 			"Only available <in [Moongate] tiles>",
 			"This Promotion is free",
@@ -60,52 +243,123 @@
 			"May Paradrop to [Moongate portal] tiles up to [128] tiles away",
 		],
 	},
+
+	{
+		"name": "Manifest",
+		"column": 8,
+		"row": 1,
+		"uniques": ["This Promotion is free",
+			"[This Unit] gains the [Manifest] status for [1] turn(s)",
+			"[This Unit] loses the [Manifest] promotion",
+			"[This Unit] gains the [Sailing] promotion <when number of [Carried [Air Unit] units] is more than [0]>",
+			"[This Unit] is destroyed <upon losing the [Sailing] promotion>",
+			"[This Unit] is destroyed <upon losing the [Manifest] status> <when number of [Carried [Air Unit] units] is less than [1]>",
+		],
+	},
+	{
+		"name": "Boarding galley",
+		"column": 8,
+		"row": 2,
+		"uniques": [
+			"This Promotion is free",
+			"Free [Galley] appears <in tiles adjacent to [Dock] tiles> <for units with [Boarding galley]>",
+			//"Only available <when adjacent to a [Galley] unit>",
+			"Can transform to [Avatar on Galley] <when adjacent to a [Galley] unit> <for all movement>",
+		],
+	},
+	{
+		"name": "Sailing",
+		"column": 8,
+		"row": 3,
+		"uniques": [
+			"This Promotion is free",
+			"[This Unit] loses the [Sailing] promotion <when number of [Carried [Air Unit] units] is less than [1]>"
+			"Free [Disembark] appears <in tiles adjacent to [Grassland] tiles> <for all movement>",
+		],
+	},
+	{
+		"name": "Land ho",
+		"column": 8,
+		"row": 4,
+		"uniques": [
+			"This Promotion is free",
+			"[This Unit] loses the [Land ho] promotion <when adjacent to a [Avatars] unit>",
+		],
+	},
+
+
+//// Status promo group ////
+	{
+		"name": "Poisoned",
+		"column": 0,
+		"row": 2,
+		"uniques": [
+		],
+	},
 	{
 		"name": "yerded",  // crowd control during testing
+		"column": 8,  // temp positioning
+		"row": 10,
 		"uniques": [
 			"[This Unit] is destroyed <upon losing the [yerded] status>",
 		],
 	},
-	{
-		"name": "Poisoned",
-		"uniques": [
-			
-		],
-	},
+
+
+//// Equipment promo group ////
 	{
 		"name": "Skiff",
+		"column": 6,
+		"row": 0,
 		"uniques": [
 		],
 	},
+        {
+		"name": "Magic carpet",
+		"column": 6,
+		"row": 1,
+		"uniques": [
+			"Can transform to [Avatar riding Magic carpet] <for [1] movement>",
+		],
+	},
+
+
+//// Spells promo group ////
 	{
-		"name": "Blink",
+		"name": "Blink",  // The spell group has other considerations, landing here for now
+		"column": 4,
+		"row": 0,			
 		"uniques": [
 			"May Paradrop to [Land] tiles up to [8] tiles away",
 		],
 	},
+
+
+//// Skills promo group ////
         {
 		"name": "Hero",
+		"column": 3,
+		"row": 0,			
 		"uniques": [
 			"[+50]% Strength <vs [Monster] units>",
 		],
 	},
         {
 		"name": "Focus",
+		"column": 3,
+		"row": 1,			
 		"uniques": [
 			"Withdraws before melee combat <with [15]% chance>",
 		],
 	},
         {
 		"name": "Open terrain",
+		"column": 3,
+		"row": 2,			
 		"uniques": [
 		  "[+1] Movement <in [features/Grass] tiles>",
 		],
 	},
-        {
-		"name": "Magic carpet",
-		"uniques": [
-			"Can transform to [Avatar riding Magic carpet] <for [1] movement>",
-		],
-	},
+
 
 ]

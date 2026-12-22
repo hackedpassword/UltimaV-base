@@ -2,7 +2,7 @@
 	{
 		"name": "Peasant",
 		"unitType": "Civilian",
-		"movement": 2,
+		"movement": 1,
 		"cost": 2,
 		"uniques": [],
 	},
@@ -10,10 +10,11 @@
 		"name": "Apparition",  // fancy unit for delivering upgrades/info when built (built=[?] phrasing atm, effort? check og U5 docs)
 		"unitType": "Civilian",
 		"movement": 8,  // eight potential turn actions
+		"cost": 20,
 		"uniques": [
 			"Can move immediately once bought",  // we afford turn action(s) but cannot drift tiles
-			"Cannot move",
-			// "Free [Bestow virtue] unit appears",  // prep, testing, air unit
+			"Cannot move", "Uncapturable",
+			//"Free [Bestow virtue] unit appears",  // prep, testing, air unit
 			"[This Unit] is destroyed <upon turn end>",
 			"Never appears as a Barbarian unit",
 		],
@@ -24,7 +25,7 @@
 	{
 		"name": "Avatar",
 		"unitType": "Avatars",
-		"movement": 2,  // any change between forms is transitive, so M=1 reduces all forms' M to 1
+		"movement": 2,  // any change between forms is transitive, so new form M=1 reduces all forms' M to 1 for that turn
 		"strength": 200,
 		"cost": 10,
 		"requiredTech": "Summoning",  // could learn a new form depending on tech age!
@@ -41,8 +42,8 @@
 				"header": 1,
 			},
 			{
-				"text":
-"Avatar: Melee, can move after attacking, can set a camp
+				"text": "
+Avatar: Melee, can move after attacking, can set a camp
 Avatar2: Melee, healing effects doubled
 Avatar3: Melee, stronger form
 Avatar4: Melee, additional attack",
@@ -93,9 +94,43 @@ Avatar4: Melee, additional attack",
 			"Cannot attack",
 			"[+1] Sight",
 		],
-	}
+
+	},{
+		"name": "Avatar on Galley",
+		"unitType": "Air Unit",
+		"movement": 1,
+		"strength": 200,
+		"uniques": ["Can transform to [Avatar] <in tiles adjacent to [Grassland] tiles> <for all movement>",
+			"Alt form",
+		],
+	},{
+		"name": "Disembark",
+		"unitType": "non Unit",
+		"movement": 1,
+		"strength": 200,
+		"uniques": ["Can carry [1] [Avatars] units",
+			"Alt form",
+			"[This Unit] gains the [Land ho] promotion <when number of [Carried [Air Unit] units] is more than [0]>",
+			"[This Unit] is destroyed <upon losing the [Land ho] promotion> <when number of [Carried [Air Unit] units] is less than [1]>",
+		],
+	},
 
 	{
+		"name": "Galley",
+		"unitType": "Sea Vehicle",
+		"movement": 1,
+		"strength": 200,
+		"range": 2,
+		"rangedStrength": 120,
+		"uniques": ["Can carry [1] [Air Unit] units",
+			"[This Unit] gains the [Manifest] status for [2] turn(s)",
+			"[+1] Sight",
+		],
+	}
+
+
+
+	{	// Generic avatar unit
 		"name": "Adventurer",
 		"unitType": "Adventurers",
 		"movement": 2,
@@ -104,7 +139,8 @@ Avatar4: Melee, additional attack",
 		"requiredTech": "Summoning",
 		"promotions": [],
 		"attackSound": "metalhit",
-		"uniques": ["Can transform to [Adventurer2] <for [0] movement>", 
+		"uniques": ["Can transform to [Adventurer2] <for [0] movement>",
+			"Limited to [1] per Civilization",
 			"Base form",
 		],
 	},{
@@ -148,6 +184,7 @@ Avatar4: Melee, additional attack",
 		"promotions": [],
 		"attackSound": "crossbow",
 		"uniques": ["Can transform to [Bard2] <for [0] movement>",
+			"Limited to [1] per Civilization",
 			"Base form",
 			"Automation is a primary action",
 		]
@@ -197,6 +234,7 @@ Avatar4: Melee, additional attack",
 		"promotions": [Open terrain],
 		"attackSound": "metalhit",
 		"uniques": ["Can transform to [Ranger2] <for [0] movement>",
+			"Limited to [1] per Civilization",
 			"Base form",
 		]
 	},{
@@ -233,42 +271,43 @@ Avatar4: Melee, additional attack",
 	},
 
 	{
-		"name": "Knight",
-		"unitType": "Knights",
+		"name": "Wizard",
+		"unitType": "Wizards",
 		"movement": 2,
 		"strength": 130,
 		"cost": 4,
 		"requiredTech": "Summoning",
 		"promotions": [],
 		"attackSound": "metalhit",
-		"uniques": ["Can transform to [Knight2] <for [0] movement>",
+		"uniques": ["Can transform to [Wizard2] <for [0] movement>",
+			"Limited to [1] per Civilization",
 			"Base form",
 		]
 	},{
-		"name": "Knight2",
-		"unitType": "Knights",
+		"name": "Wizard2",
+		"unitType": "Wizards",
 		"movement": 2,
 		"strength": 130,
 		"attackSound": "metalhit",
-		"uniques": ["Can transform to [Knight3] <for [0] movement>",
+		"uniques": ["Can transform to [Wizard3] <for [0] movement>",
 			"Alt form",
 			"Will not be displayed in Civilopedia"]
 	},{
-		"name": "Knight3",
-		"unitType": "Knights",
+		"name": "Wizard3",
+		"unitType": "Wizards",
 		"movement": 2,
 		"strength": 130,
 		"attackSound": "metalhit",
-		"uniques": ["Can transform to [Knight4] <for [0] movement>",
+		"uniques": ["Can transform to [Wizard4] <for [0] movement>",
 			"Alt form",
 			"Will not be displayed in Civilopedia"]
 	},{
-		"name": "Knight4",
-		"unitType": "Knights",
+		"name": "Wizard4",
+		"unitType": "Wizards",
 		"movement": 2,
 		"strength": 150,
 		"attackSound": "metalhit",
-		"uniques": ["Can transform to [Knight] <for [0] movement>",
+		"uniques": ["Can transform to [Wizard] <for [0] movement>",
 			"Alt form",
 			"Will not be displayed in Civilopedia"]
 	},
@@ -293,19 +332,7 @@ Avatar4: Melee, additional attack",
 	},
 
 
-// Monsters
-
-	{
-		"name": "Orc",
-		"unitType": "Monster",
-		"movement": 1,
-		"uniqueTo": "Barbarians",
-		"strength": 30,
-		"uniques": [
-			"Destroys tile improvements when attacking",
-			"Can transform to [Splat] <upon being defeated>",
-		],
-	},
+// Monsters - land
 
 	{
 		"name": "Troll",
@@ -345,9 +372,9 @@ Avatar4: Melee, additional attack",
 		"name": "Ettin",
 		"unitType": "Monster",
 		"uniqueTo": "Barbarians",
-		"range": 2,
 		"movement": 1,
 		"strength": 90,
+		"range": 2,
 		"rangedStrength": 60,
 		"uniques": [
 			"Destroys tile improvements when attacking",
@@ -361,9 +388,103 @@ Avatar4: Melee, additional attack",
 		"movement": 2,
 		"strength": 30,
 		"uniques": [
-			"Can transform to [Splat] <upon being defeated>",
+			"Can transform to [Splat] <upon being defeated>",  // more dev to work
 		],
 	},
+	{
+		"name": "Beholder",
+		"unitType": "Monster",
+		"uniqueTo": "Barbarians",
+		"movement": 2,
+		"strength": 30,
+		"range": 1,
+		"rangedStrength": 100,
+		"uniques": [
+		],
+	},
+	{
+		"name": "Daemon",
+		"unitType": "Monster",
+		"uniqueTo": "Barbarians",
+		"movement": 2,
+		"strength": 150,
+		"uniques": [
+		],
+	},
+	{
+		"name": "Dragon",
+		"unitType": "Monster",
+		"uniqueTo": "Barbarians",
+		"movement": 2,
+		"strength": 180,
+		"uniques": [
+		],
+	},
+	{
+		"name": "Orc",
+		"unitType": "Monster",
+		"movement": 1,
+		"uniqueTo": "Barbarians",
+		"strength": 30,
+		"uniques": [
+			"Destroys tile improvements when attacking",
+		],
+	},
+
+
+// Monsters - water
+
+	{
+		"name": "Squid",
+		"unitType": "Sea Monster",
+		"uniqueTo": "Barbarians",
+		"movement": 2,
+		"strength": 50,
+		"uniques": [
+		],
+	},
+	{
+		"name": "Sea serpent",
+		"unitType": "Sea Monster",
+		"uniqueTo": "Barbarians",
+		"movement": 2,
+		"strength": 120,
+		"uniques": [
+		],
+	},
+	{
+		"name": "Whirlpool",
+		"unitType": "Sea Monster",
+		"uniqueTo": "Barbarians",
+		"movement": 2,
+		"strength": 150,
+		"uniques": [
+		],
+	},
+	{
+		"name": "Whirlpool2",
+		"unitType": "Sea Monster",
+		"uniqueTo": "Barbarians",
+		"movement": 2,
+		"strength": 100,
+		"uniques": [
+		],
+	},
+	{
+		"name": "Magical seahorse",
+		"unitType": "Sea Monster",
+		"uniqueTo": "Barbarians",
+		"movement": 2,
+		"strength": 70,
+		"range": 2,
+		"rangedStrength": 75,
+		"uniques": [
+		],
+	},
+
+
+
+
 
 // Helper entities
 
@@ -380,17 +501,15 @@ Avatar4: Melee, additional attack",
 		],
 	},
 
-/*
 // <3 thy modhax
 	{   // this will be an air unit, intended to be transferred to a party member, granting buffs to the carrying unit upon sacrifice
 		"name": "Bestow virtue",
-		"UnitType": "Virtues",
+		"unitType": "Virtues",
 		"movement": 2,
 		"strength": 1,
 		"uniques": [
-			"",
 		],
 	},
 
-*/
+
 ]

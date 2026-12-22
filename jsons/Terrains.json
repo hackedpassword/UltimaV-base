@@ -439,7 +439,7 @@
 	{
 		"name": "Brush",
 		"type": "TerrainFeature",
-		"movementCost": 1
+		"movementCost": 1,
 		"overrideStats": false,
 		"unbuildable": true,
 		"defenceBonus": 0.1,
@@ -448,6 +448,12 @@
 			"Vegetation",
 			"[99]% Chance to be destroyed by nukes",  // this works, can set values to TerrainFeatures
 		],
+	},
+	{	// TF overlay
+		"name": "features/Grass", // Grasspatch
+		"type": "TerrainFeature",
+		"occursOn": ["River", "Desert shoreline","Desert","Flatland shoreline","Flatland","Grassland shoreline","Grassland"],
+		"uniques": ["TerrainDecor"],
 	},
 	{
 		"name": "Woods",
@@ -511,12 +517,6 @@
 			"Has an elevation of [1] for visibility calculations",
 			"[+10] Strength for cities built on this terrain",
 		],
-	},
-	{	// TF overlay
-		"name": "features/Grass", // Grasspatch
-		"type": "TerrainFeature",
-		"occursOn": ["River", "Desert shoreline","Desert","Flatland shoreline","Flatland","Grassland shoreline","Grassland"],
-		"uniques": ["TerrainDecor"],
 	},
 	{
 		"name": "Swamp",
@@ -1068,7 +1068,9 @@
 		"type": "TerrainFeature",
 		"unbuildable": true,
 		"occursOn": ["Surf shore","Surf","Coast shore","Coast"],
-		"uniques": [],
+		"uniques": [
+			"Grants [Boarding galley] ([Call for a ship]) to adjacent [Avatars] units for the rest of the game",
+		],
 	},
 
 	//////// Quaint little bridges ////////
@@ -1422,27 +1424,7 @@
 		"movementCost": 2,
 		"uniques": []
 	},
-	{
-		"name": "Jungle",
-		"type": "TerrainFeature",
-		"food": 0,
-		"movementCost": 4,
-		"overrideStats": true,
-		"unbuildable": true,
-		"defenceBonus": 0.25,
-		"occursOn": ["Flatland","Grassland"],
-		"uniques": [],
-	},
-	{
-		"name": "Marsh",
-		"type": "TerrainFeature",
-		"food": -1,
-		"movementCost": 2,
-		"unbuildable": true,
-		"defenceBonus": -0.4,
-		"occursOn": ["Grassland"],
-		"uniques": [],
-	},
+
 
 
 
