@@ -100,8 +100,10 @@ Avatar4: Melee, additional attack",
 		"unitType": "Air Unit",
 		"movement": 1,
 		"strength": 200,
-		"uniques": ["[This Unit] loses [2] movement <upon entering a [Water] tile>",
+		"uniques": ["[This Unit] loses [2] movement <upon entering a [Water] tile>",  // no actions available while ship in motion
 			"Can transform to [Avatar] <in tiles adjacent to [Grassland] tiles> <for all movement>",
+			"Can transform to [Avatar] <in tiles adjacent to [Flatland] tiles> <for all movement>",
+			"Can transform to [Avatar] <in tiles adjacent to [Desert] tiles> <for all movement>",
 			"Alt form",
 		],
 	/*},{
@@ -139,14 +141,14 @@ Avatar4: Melee, additional attack",
 		"range": 2,
 		"rangedStrength": 120,
 		"uniques": ["Can carry [1] [Air Unit] units",
-			"[-1] Movement <upon turn start>",  // base M is forced to 3
-			"[+1] Movement <when adjacent to a [Player] unit> <upon turn start>",  // movement can be manipulated with 'upon' as that seems to apply at fixed game states
+			"[-1] Movement <upon turn start>",  // base M is forced to 3, now 2
+			"[This Unit] loses [1] movement <when adjacent to a [Player] unit> <upon turn start>",  // movement can be manipulated with 'upon' as that seems to apply at fixed game states
 			"[This Unit] loses [1] movement <when number of [Carried [Air Unit] units] is equal to [0]> <upon turn start>",  // this unique allows the carried counter conditional against movement (crashes with [#] Movement)
-			"[This Unit] loses [1] movement <in tiles adjacent to [Grassland] tiles> <when number of [Carried [Air Unit] units] is more than [0]> <upon turn start>",  // upon turn start also implies upon spawn
 			"[-1] Movement <upon entering a [Coast] tile>",
-			"[+1] Movement <in [Surf] tiles> <upon turn start>",
+			"[+1] Movement <in [Surf] tiles> <upon turn start>",  // upon turn start also implies upon spawn
 			"[+2] Movement <in [Ocean] tiles> <upon turn start>",
-			"Cannot attack <when number of [Carried [Air Unit] units] is less than [1]>",
+			"Cannot attack <when number of [Carried [Air Unit] units] is equal to [0]>",
+			"[This Unit] loses [1] movement <when number of [Carried [Air Unit] units] is equal to [0]> <for all movement>",
 			"[This Unit] gains the [Manifest] status for [2] turn(s)",
 			"[+1] Sight",
 			"[-1] Sight <in [Rough Ocean] tiles> <upon turn start>",

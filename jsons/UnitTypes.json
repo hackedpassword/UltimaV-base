@@ -38,7 +38,6 @@
 			"[This Unit] gains the [Hero] promotion <upon entering a [Manufactory] tile>",
 
 			"[This Unit] loses the [Boarding galley] promotion <in tiles not adjacent to [Grassland] tiles>",
-			"Transfer Movement to [Galley] <for [0] movement>",
 
 			"Never appears as a Barbarian unit",
 			"Cannot be purchased",
