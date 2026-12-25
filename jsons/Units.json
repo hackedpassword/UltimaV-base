@@ -138,10 +138,11 @@ Avatar4: Melee, additional attack",
 		"unitType": "Sea Vehicle",
 		"movement": 1,
 		"strength": 200,
+		"cost": 500,
 		"range": 2,
 		"rangedStrength": 120,
 		"uniques": ["Can carry [1] [Air Unit] units",
-			"[-1] Movement <upon turn start>",  // base M is forced to 3, now 2
+			// Info: base M gets +2 via Nations buff, start M=2
 			"[This Unit] loses [1] movement <when adjacent to a [Player] unit> <upon turn start>",  // movement can be manipulated with 'upon' as that seems to apply at fixed game states
 			"[This Unit] loses [1] movement <when number of [Carried [Air Unit] units] is equal to [0]> <upon turn start>",  // this unique allows the carried counter conditional against movement (crashes with [#] Movement)
 			"[-1] Movement <upon entering a [Coast] tile>",
@@ -466,7 +467,7 @@ Avatar4: Melee, additional attack",
 		"range": 2,
 		"rangedStrength": 175,
 		"uniques": [
-			"When defeating a [Player] unit, earn [0] Gold and recruit it",
+			//"When defeating a [Player] unit, earn [0] Gold and recruit it",  // modchecker says :p
 		],
 	},
 

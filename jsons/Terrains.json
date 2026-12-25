@@ -163,7 +163,6 @@
         	"gold": 0,
 		"movementCost": 1,
 		"uniques": ["Has an elevation of [0] for visibility calculations",
-			"Blocks line-of-sight from tiles at same elevation",
 			"Desert",
 		],
 		"RGB": [255, 255, 85]
@@ -195,7 +194,8 @@
 		"food": 0,
 		"gold": 0,
 		"movementCost": 1,
-		"uniques": ["Has an elevation of [1] for visibility calculations",
+		"uniques": ["Has an elevation of [0] for visibility calculations",
+			"Blocks line-of-sight from tiles at same elevation",
 			"Water",
 		],
 		"RGB": [85, 85, 255]
@@ -206,7 +206,8 @@
 		"food": 0,
 		"gold": 0,
 		"movementCost": 1,
-		"uniques": ["Has an elevation of [1] for visibility calculations",
+		"uniques": ["Has an elevation of [0] for visibility calculations",
+			"Blocks line-of-sight from tiles at same elevation",
 			"Surf","Water"],
 		"RGB": [85, 85, 255]
 	},
@@ -216,7 +217,7 @@
 		"food": 0,
 		"gold": 0,
 		"movementCost": 1,
-		"uniques": ["Has an elevation of [2] for visibility calculations",
+		"uniques": ["Has an elevation of [1] for visibility calculations",
 			"Water",
 		],
 		"RGB": [0, 0, 170]
@@ -424,8 +425,27 @@
 //////// TerrainFeatures //////////
 //////////////////////////////////
 
-	// To use the spacer lines, we must create a new asset per spacer. Can't re-use the same or they'll just LIFO
-	{ "name":"editor/menu/spacer00","type":"TerrainFeature","unbuildable":true,"uniques":["_Editor_"], }	// Menu spacer
+	// To use the spacer lines, we must create a new asset per spacer. Can't re-use the same name or they'll just LIFO.
+	// The first spacer will also be used as a validation suppressor shim.
+	{
+		"name":"editor/menu/spacer00",	// Menu spacer
+		"type":"TerrainFeature",
+		"unbuildable":true,
+		"uniques":["_Editor_",
+			"Comment [_Editor_] <hidden from users>",
+			"Comment [EditorUnit] <hidden from users>",
+			"Comment [EditorEntity] <hidden from users>",
+			"Comment [Mountain] <hidden from users>",
+			"Comment [TerrainDecor] <hidden from users>",
+			"Comment [TerrainDetail] <hidden from users>"
+			"Comment [waterline] <hidden from users>",
+			"Comment [Path] <hidden from users>",
+			"Comment [Landmark] <hidden from users>",
+			"Comment [Bridge] <hidden from users>",
+		],
+	},
+
+	// Unciv json is so very accommodating... no trailing comma on the {} block!
 	{ "name":"editor/menu/header","type":"TerrainFeature","unbuildable":true,"uniques":["_Editor_"], }	// Flashy menu gfx
 	{ "name":"editor/menu/spacer01","type":"TerrainFeature","unbuildable":true,"uniques":["_Editor_"], }	// Menu spacer
 
@@ -548,28 +568,28 @@
 	// devnotes: Applying this over a G&K Forest would blank the forest .. any other TF would work. Had to copy
 	// ForestG.png to Forest.png (just more artifacts of an unmigrated tileset that will be properly fixed later)
 	{
-		"name": "waterline/◤", // legacy - "shoreline NW straight"
+		"name": "waterline/◤",
 		"type": "TerrainFeature",
 		"unbuildable": true,
 		"occursOn": ["River", "Desert","Desert shoreline","Mountain","Mountain shoreline","Flatland","Flatland shoreline","Grassland shoreline","Grassland"],
 		"uniques": ["TerrainDecor","Grassland","waterline"],
 	},
 	{
-		"name": "waterline/◥", // legacy - "shoreline NE straight"
-		"type": "TerrainFeature",
-		"unbuildable": true,
-		"occursOn": ["River", "Desert","Desert shoreline","Mountain","Mountain shoreline","Flatland","Flatland shoreline","Grassland shoreline","Grassland"],
-		"uniques": ["TerrainDecor","Grassland","shoreline"],
-	},
-	{
-		"name": "waterline/◣", // legacy - "shoreline SW straight"
+		"name": "waterline/◥",
 		"type": "TerrainFeature",
 		"unbuildable": true,
 		"occursOn": ["River", "Desert","Desert shoreline","Mountain","Mountain shoreline","Flatland","Flatland shoreline","Grassland shoreline","Grassland"],
 		"uniques": ["TerrainDecor","Grassland","waterline"],
 	},
 	{
-		"name": "waterline/◢", // legacy - "shoreline SE straight"
+		"name": "waterline/◣",
+		"type": "TerrainFeature",
+		"unbuildable": true,
+		"occursOn": ["River", "Desert","Desert shoreline","Mountain","Mountain shoreline","Flatland","Flatland shoreline","Grassland shoreline","Grassland"],
+		"uniques": ["TerrainDecor","Grassland","waterline"],
+	},
+	{
+		"name": "waterline/◢",
 		"type": "TerrainFeature",
 		"unbuildable": true,
 		"occursOn": ["River", "Desert","Desert shoreline","Mountain","Mountain shoreline","Flatland","Flatland shoreline","Grassland shoreline","Grassland"],
@@ -578,28 +598,28 @@
 
 // [Water] shore decors (water major -> land)
 	{
-		"name": "waterline/◸", // legacy - "Shore NW straight"
+		"name": "waterline/◸",
 		"type": "TerrainFeature",
 		"unbuildable": true,
 		"occursOn": ["River", "Surf shore","Surf","Coast shore","Coast"],
 		"uniques": ["TerrainDecor","Coast","waterline"],
 	},
 	{
-		"name": "waterline/◹", // legacy - "Shore NE straight"
+		"name": "waterline/◹",
 		"type": "TerrainFeature",
 		"unbuildable": true,
 		"occursOn": ["River", "Surf shore","Surf","Coast shore","Coast"],
 		"uniques": ["TerrainDecor","Coast","waterline"],
 	},
 	{
-		"name": "waterline/◺", // legacy - "Shore SW straight"
+		"name": "waterline/◺",
 		"type": "TerrainFeature",
 		"unbuildable": true,
 		"occursOn": ["River", "Surf shore","Surf","Coast shore","Coast"],
 		"uniques": ["TerrainDecor","Coast","waterline"],
 	},
 	{
-		"name": "waterline/◿", // legacy - "Shore SE straight"
+		"name": "waterline/◿",
 		"type": "TerrainFeature",
 		"unbuildable": true,
 		"occursOn": ["River", "Surf shore","Surf","Coast shore","Coast"],
@@ -1180,19 +1200,19 @@
 		"type": "TerrainFeature",
 		"unbuildable": true,
 		//"occursOn": [],  // Let `Editor` handle this.
-		"uniques": [ "TerrainDecor","_Editor_","Terrain"],
+		"uniques": [ "TerrainDecor","_Editor_"],
 	},
 	{
 		"name": "editor/terrain/Striped square",	// a bit more fidelity for revealing alignments
 		"type": "TerrainFeature",
 		"unbuildable": true,
-		"uniques": [ "TerrainDecor","_Editor_","Terrain"],
+		"uniques": [ "TerrainDecor","_Editor_"],
 	},
 	{
 		"name": "editor/terrain/Edging square",		// used usually for filling an area to plug fill boundaries within
 		"type": "TerrainFeature",
 		"unbuildable": true,
-		"uniques": [ "TerrainDecor","_Editor_","Terrain"],
+		"uniques": [ "TerrainDecor","_Editor_"],
 	},
 	{
 		"name": "editor/terrain/Ocean aligner",		// excellent in finding how overlaps are artifacting
@@ -1267,7 +1287,7 @@
 		"type": "TerrainFeature",
 		"unbuildable": true,
 		"occursOn": ["Grassland","Flatland","Desert","Mountain","Snow"],
-		"uniques": [ "TerrainDecor","_Editor_","Entity"],
+		"uniques": [ "TerrainDecor","_Editor_","EditorEntity"],
 	},
 
 	// Unit sprites, doing a Pretty Good (tm) job of showing units on the field, missing unit icons inherently. Render order artifacts the sprite
@@ -1276,49 +1296,49 @@
 		"type": "TerrainFeature",
 		"unbuildable": true,
 		"occursOn": ["Grassland","Flatland","Desert","Mountain","Snow"],
-		"uniques": [ "TerrainDecor","_Editor_","Unit"],
+		"uniques": [ "TerrainDecor","_Editor_","EditorUnit"],
 	},
 	{
 		"name": "editor/units/Editor unit 2",
 		"type": "TerrainFeature",
 		"unbuildable": true,
 		"occursOn": ["Grassland","Flatland","Desert","Mountain","Snow"],
-		"uniques": [ "TerrainDecor","_Editor_","Unit"],
+		"uniques": [ "TerrainDecor","_Editor_","EditorUnit"],
 	},
 	{
 		"name": "editor/units/Editor unit 3",
 		"type": "TerrainFeature",
 		"unbuildable": true,
 		"occursOn": ["Grassland","Flatland","Desert","Mountain","Snow"],
-		"uniques": [ "TerrainDecor","_Editor_","Unit"],
+		"uniques": [ "TerrainDecor","_Editor_","EditorUnit"],
 	},
 	{
 		"name": "editor/units/Editor unit 4",
 		"type": "TerrainFeature",
 		"unbuildable": true,
 		"occursOn": ["Grassland","Flatland","Desert","Mountain","Snow"],
-		"uniques": [ "TerrainDecor","_Editor_","Unit"],
+		"uniques": [ "TerrainDecor","_Editor_","EditorUnit"],
 	},
 	{
 		"name": "editor/units/Editor unit 5",
 		"type": "TerrainFeature",
 		"unbuildable": true,
 		"occursOn": ["Grassland","Flatland","Desert","Mountain","Snow"],
-		"uniques": [ "TerrainDecor","_Editor_","Unit"],
+		"uniques": [ "TerrainDecor","_Editor_","EditorUnit"],
 	},
 	{
 		"name": "editor/units/Editor unit 6",
 		"type": "TerrainFeature",
 		"unbuildable": true,
 		"occursOn": ["Grassland","Flatland","Desert","Mountain","Snow"],
-		"uniques": [ "TerrainDecor","_Editor_","Unit"],
+		"uniques": [ "TerrainDecor","_Editor_","EditorUnit"],
 	},
 	{
 		"name": "editor/units/Editor unit 7",
 		"type": "TerrainFeature",
 		"unbuildable": true,
 		"occursOn": ["Grassland","Flatland","Desert","Mountain","Snow"],
-		"uniques": [ "TerrainDecor","_Editor_","Unit"],
+		"uniques": [ "TerrainDecor","_Editor_","EditorUnit"],
 	},
 
 	// Water units, serial 10..19
@@ -1327,14 +1347,14 @@
 		"type": "TerrainFeature",
 		"unbuildable": true,
 		"occursOn": ["Coast","Ocean","Coast shore","Surf shore","Surf"],
-		"uniques": [ "TerrainDecor","_Editor_","Unit"],
+		"uniques": [ "TerrainDecor","_Editor_","EditorUnit"],
 	},
 	{
 		"name": "editor/units/Editor unit 11",
 		"type": "TerrainFeature",
 		"unbuildable": true,
 		"occursOn": ["Coast","Ocean","Coast shore","Surf shore","Surf"],
-		"uniques": [ "TerrainDecor","_Editor_","Unit"],
+		"uniques": [ "TerrainDecor","_Editor_","EditorUnit"],
 	},
 
 

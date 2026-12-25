@@ -2200,35 +2200,35 @@ TileSets/Ultima/Tiles/dungeons/Shame
   index: -1
 TileSets/Ultima/Tiles/Fallout
   rotate: false
-  xy: 1868, 324
+  xy: 1988, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Fallout2
   rotate: false
-  xy: 1908, 324
+  xy: 528, 252
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Lava
   rotate: false
-  xy: 1908, 324
+  xy: 528, 252
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Farm
   rotate: false
-  xy: 1948, 324
+  xy: 528, 212
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Farm-Pillaged
   rotate: false
-  xy: 1988, 324
+  xy: 528, 172
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
@@ -2270,84 +2270,84 @@ TileSets/Ultima/Tiles/FarmP-Pillaged
   index: -1
 TileSets/Ultima/Tiles/FarmPH-Pillaged
   rotate: false
-  xy: 528, 252
+  xy: 528, 132
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Flatland
   rotate: false
-  xy: 528, 212
+  xy: 688, 338
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Flatland shoreline
   rotate: false
-  xy: 528, 212
+  xy: 688, 338
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Flatland Farm
   rotate: false
-  xy: 528, 172
+  xy: 568, 308
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Forest
   rotate: false
-  xy: 528, 132
+  xy: 608, 308
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Fort-Pillaged
   rotate: false
-  xy: 568, 212
+  xy: 648, 308
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Gems
   rotate: false
-  xy: 608, 348
+  xy: 688, 298
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Glass Sword
   rotate: false
-  xy: 568, 308
+  xy: 688, 258
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Grassland
   rotate: false
-  xy: 648, 308
+  xy: 648, 228
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Grassland shoreline
   rotate: false
-  xy: 648, 308
+  xy: 648, 228
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/River
   rotate: false
-  xy: 648, 308
+  xy: 648, 228
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Hill
   rotate: false
-  xy: 688, 258
+  xy: 808, 316
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
@@ -2387,13 +2387,6 @@ TileSets/Ultima/Tiles/Iron
   orig: 48, 48
   offset: 0, 0
   index: -1
-TileSets/Ultima/Tiles/Jungle
-  rotate: false
-  xy: 728, 276
-  size: 32, 32
-  orig: 32, 32
-  offset: 0, 0
-  index: -1
 TileSets/Ultima/Tiles/Landmark
   rotate: false
   xy: 1588, 444
@@ -2410,7 +2403,7 @@ TileSets/Ultima/Tiles/Left Statue
   index: -1
 TileSets/Ultima/Tiles/Lighthouse
   rotate: false
-  xy: 808, 316
+  xy: 888, 316
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
@@ -2445,7 +2438,7 @@ TileSets/Ultima/Tiles/Lumber mill
   index: -1
 TileSets/Ultima/Tiles/Mandrake Root
   rotate: false
-  xy: 768, 276
+  xy: 848, 276
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
@@ -2455,13 +2448,6 @@ TileSets/Ultima/Tiles/Manufactory
   xy: 1948, 444
   size: 64, 64
   orig: 64, 64
-  offset: 0, 0
-  index: -1
-TileSets/Ultima/Tiles/Marsh
-  rotate: false
-  xy: 848, 316
-  size: 32, 32
-  orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Mine
@@ -2480,42 +2466,42 @@ TileSets/Ultima/Tiles/Moongate
   index: -1
 TileSets/Ultima/Tiles/Mountain
   rotate: false
-  xy: 1008, 284
+  xy: 1208, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Mountain shoreline
   rotate: false
-  xy: 1008, 284
+  xy: 1208, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Nightshade
   rotate: false
-  xy: 1048, 284
+  xy: 1248, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Oasis
   rotate: false
-  xy: 1248, 284
+  xy: 1448, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Ocean
   rotate: false
-  xy: 1288, 284
+  xy: 1488, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Plains
   rotate: false
-  xy: 1448, 284
+  xy: 1648, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
@@ -2543,7 +2529,7 @@ TileSets/Ultima/Tiles/Railroad-Pillaged
   index: -1
 TileSets/Ultima/Tiles/Right Statue
   rotate: false
-  xy: 1608, 284
+  xy: 1688, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
@@ -2557,7 +2543,7 @@ TileSets/Ultima/Tiles/Ring
   index: -1
 TileSets/Ultima/Tiles/River-Bottom
   rotate: false
-  xy: 1648, 284
+  xy: 1728, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
@@ -2571,21 +2557,21 @@ TileSets/Ultima/Tiles/River-BottomLeft
   index: -1
 TileSets/Ultima/Tiles/River-BottomRight
   rotate: false
-  xy: 1688, 284
+  xy: 1768, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Rough Ocean
   rotate: false
-  xy: 1848, 284
+  xy: 1928, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Sacred Ground
   rotate: false
-  xy: 1888, 284
+  xy: 1968, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
@@ -2606,7 +2592,7 @@ TileSets/Ultima/Tiles/Scroll
   index: -1
 TileSets/Ultima/Tiles/Shrine
   rotate: false
-  xy: 848, 196
+  xy: 608, 188
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
@@ -2620,77 +2606,77 @@ TileSets/Ultima/Tiles/Shrine of the Avatar
   index: -1
 TileSets/Ultima/Tiles/Shrine of the Codex
   rotate: false
-  xy: 888, 196
+  xy: 648, 188
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Snow
   rotate: false
-  xy: 648, 188
+  xy: 728, 156
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Stone
   rotate: false
-  xy: 728, 156
+  xy: 848, 156
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Surf
   rotate: false
-  xy: 848, 156
+  xy: 1008, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Surf shore
   rotate: false
-  xy: 848, 156
+  xy: 1008, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Swamp
   rotate: false
-  xy: 888, 156
+  xy: 1048, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/The Hallowed Meadow
   rotate: false
-  xy: 1088, 244
+  xy: 1208, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Thicket
   rotate: false
-  xy: 1128, 244
+  xy: 1248, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Trading post-Pillaged
   rotate: false
-  xy: 1168, 244
+  xy: 1288, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Treasure
   rotate: false
-  xy: 1208, 244
+  xy: 1328, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Tundra
   rotate: false
-  xy: 1288, 244
+  xy: 1408, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
@@ -2704,28 +2690,28 @@ TileSets/Ultima/Tiles/Uranium
   index: -1
 TileSets/Ultima/Tiles/Village
   rotate: false
-  xy: 1328, 244
+  xy: 1448, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Waterfall
   rotate: false
-  xy: 1368, 244
+  xy: 1488, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Well
   rotate: false
-  xy: 1408, 244
+  xy: 1528, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/Wishing well
   rotate: false
-  xy: 1408, 244
+  xy: 1528, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
@@ -2739,7 +2725,7 @@ TileSets/Ultima/Tiles/Wisp
   index: -1
 TileSets/Ultima/Tiles/Woods
   rotate: false
-  xy: 1488, 244
+  xy: 1608, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
@@ -2753,28 +2739,28 @@ TileSets/Ultima/Tiles/_Editor_
   index: -1
 TileSets/Ultima/Tiles/bridge/⮝ ][
   rotate: false
-  xy: 848, 116
+  xy: 928, 128
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/bridge/⮝ ⎶
   rotate: false
-  xy: 928, 88
+  xy: 968, 164
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/bridge/⮟ ][
   rotate: false
-  xy: 1248, 204
+  xy: 1288, 204
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/bridge/⮟ ⎶
   rotate: false
-  xy: 1208, 124
+  xy: 1248, 124
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
@@ -2858,7 +2844,7 @@ TileSets/Ultima/Tiles/decor/Drinks
   index: -1
 TileSets/Ultima/Tiles/decor/Eternal Flame
   rotate: false
-  xy: 1788, 324
+  xy: 1908, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
@@ -2907,56 +2893,56 @@ TileSets/Ultima/Tiles/decor/sleeping
   index: -1
 TileSets/Ultima/Tiles/detail/Hills ◰
   rotate: false
-  xy: 648, 228
+  xy: 768, 276
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/detail/Hills ◱
   rotate: false
-  xy: 688, 218
+  xy: 848, 316
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/detail/Hills ◲
   rotate: false
-  xy: 728, 316
+  xy: 768, 236
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/detail/Hills ◳
   rotate: false
-  xy: 768, 316
+  xy: 808, 276
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/detail/Sand ◰
   rotate: false
-  xy: 1928, 284
+  xy: 2008, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/detail/Sand ◱
   rotate: false
-  xy: 1968, 284
+  xy: 728, 196
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/detail/Sand ◲
   rotate: false
-  xy: 2008, 284
+  xy: 768, 196
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/detail/Sand ◳
   rotate: false
-  xy: 728, 196
+  xy: 808, 196
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
@@ -3033,21 +3019,21 @@ TileSets/Ultima/Tiles/editor/⚕
   index: -1
 TileSets/Ultima/Tiles/editor/Notch detail
   rotate: false
-  xy: 1088, 284
+  xy: 1288, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/editor/Notch overlay
   rotate: false
-  xy: 1128, 284
+  xy: 1328, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/editor/Notch template
   rotate: false
-  xy: 1168, 284
+  xy: 1368, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
@@ -3082,7 +3068,7 @@ TileSets/Ultima/Tiles/editor/alignment/large (64x64) detailed
   index: -1
 TileSets/Ultima/Tiles/editor/alignment/raw tile
   rotate: false
-  xy: 1688, 244
+  xy: 1808, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
@@ -3117,7 +3103,7 @@ TileSets/Ultima/Tiles/editor/menu/___⚕⚕ Eᴅɪᴛᴏʀ Sᴘʀɪᴛᴇs ⚕�
   index: -1
 TileSets/Ultima/Tiles/editor/menu/___⚘⚘ Tᴇʀʀᴀɪɴ Dᴇᴄᴏʀᴀᴛɪᴏɴs ⚘⚘___
   rotate: false
-  xy: 1552, 184
+  xy: 1552, 180
   size: 16, 16
   orig: 16, 16
   offset: 0, 0
@@ -3201,14 +3187,14 @@ TileSets/Ultima/Tiles/editor/terrain/Edging square
   index: -1
 TileSets/Ultima/Tiles/editor/terrain/Ocean aligner
   rotate: false
-  xy: 1328, 284
+  xy: 1528, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/editor/terrain/Striped square
   rotate: false
-  xy: 768, 156
+  xy: 888, 156
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
@@ -3250,21 +3236,21 @@ TileSets/Ultima/Units/Units/Mechanized Infantry3
   index: -1
 TileSets/Ultima/Tiles/editor/units/Editor unit 10
   rotate: false
-  xy: 988, 324
+  xy: 948, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Missile Cruiser2
   rotate: false
-  xy: 988, 324
+  xy: 948, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/editor/units/Editor unit 11
   rotate: false
-  xy: 1028, 324
+  xy: 988, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
@@ -3318,20 +3304,6 @@ TileSets/Ultima/Tiles/editor/units/Editor unit 6
   orig: 40, 40
   offset: 0, 0
   index: -1
-TileSets/Ultima/Tiles/editor/units/Editor unit 7
-  rotate: false
-  xy: 948, 324
-  size: 32, 32
-  orig: 32, 32
-  offset: 0, 0
-  index: -1
-TileSets/Ultima/Units/Ranger
-  rotate: false
-  xy: 948, 324
-  size: 32, 32
-  orig: 32, 32
-  offset: 0, 0
-  index: -1
 TileSets/Ultima/Tiles/features/Dirt
   rotate: false
   xy: 1708, 364
@@ -3341,434 +3313,434 @@ TileSets/Ultima/Tiles/features/Dirt
   index: -1
 TileSets/Ultima/Tiles/features/Grass
   rotate: false
-  xy: 608, 308
+  xy: 608, 228
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/features/Hills
   rotate: false
-  xy: 608, 228
+  xy: 728, 236
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/path/║
   rotate: false
-  xy: 1728, 244
+  xy: 1848, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/path/⮝ ˭
   rotate: false
-  xy: 888, 116
+  xy: 928, 88
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/path/⮝ ╔
   rotate: false
-  xy: 968, 204
+  xy: 1048, 204
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/path/⮝ ╗
   rotate: false
-  xy: 968, 164
+  xy: 1008, 164
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/path/⮝ ╗╚ ⮟
   rotate: false
-  xy: 968, 124
+  xy: 1008, 124
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/path/⮝ ╚
   rotate: false
-  xy: 1008, 164
+  xy: 1048, 164
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/path/⮝ ╝
   rotate: false
-  xy: 1008, 124
+  xy: 1048, 124
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/path/⮝ ╦
   rotate: false
-  xy: 1088, 164
+  xy: 1128, 164
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/path/⮟ ‗
   rotate: false
-  xy: 1168, 124
+  xy: 1208, 124
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/path/⮟ ╔
   rotate: false
-  xy: 1248, 164
+  xy: 1288, 164
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/path/⮟ ╗
   rotate: false
-  xy: 1248, 124
+  xy: 1288, 124
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/path/⮟ ╚
   rotate: false
-  xy: 1368, 204
+  xy: 1408, 204
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/path/⮟ ╝
   rotate: false
-  xy: 1328, 164
+  xy: 1368, 164
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/path/⮟ ╝╔ ⮝
   rotate: false
-  xy: 1328, 124
+  xy: 1368, 124
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/path/⮟ ╩
   rotate: false
-  xy: 1368, 124
+  xy: 1448, 164
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/║
   rotate: false
-  xy: 1768, 244
+  xy: 1888, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮝ ˭
   rotate: false
-  xy: 928, 168
+  xy: 968, 204
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮝ ⋗▨
   rotate: false
-  xy: 928, 128
+  xy: 1008, 204
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮝ ╔
   rotate: false
-  xy: 1008, 204
+  xy: 968, 124
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮝ ╗
   rotate: false
-  xy: 1048, 204
+  xy: 1088, 204
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮝ ╚
   rotate: false
-  xy: 1088, 204
+  xy: 1128, 204
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮝ ╝
   rotate: false
-  xy: 1048, 164
+  xy: 1088, 164
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮝ ╠
   rotate: false
-  xy: 1128, 204
+  xy: 1168, 204
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮝ ╣
   rotate: false
-  xy: 1048, 124
+  xy: 1088, 124
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮝ ╦
   rotate: false
-  xy: 1168, 204
+  xy: 1208, 204
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮝ ╩
   rotate: false
-  xy: 1088, 124
+  xy: 1128, 124
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮝ ▀
   rotate: false
-  xy: 1128, 164
+  xy: 1168, 164
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮝ ▨⋖
   rotate: false
-  xy: 1208, 204
+  xy: 1248, 204
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮝ ⩓
   rotate: false
-  xy: 1128, 124
+  xy: 1168, 124
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮝ ⩔
   rotate: false
-  xy: 1168, 164
+  xy: 1208, 164
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮟ ‗
   rotate: false
-  xy: 1208, 164
+  xy: 1248, 164
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮟ ⋗▨
   rotate: false
-  xy: 1288, 204
+  xy: 1328, 204
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮟ ╔
   rotate: false
-  xy: 1328, 204
+  xy: 1368, 204
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮟ ╗
   rotate: false
-  xy: 1288, 164
+  xy: 1328, 164
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮟ ╚
   rotate: false
-  xy: 1288, 124
+  xy: 1328, 124
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮟ ╝
   rotate: false
-  xy: 1408, 204
+  xy: 1448, 204
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮟ ╠
   rotate: false
-  xy: 1368, 164
+  xy: 1408, 164
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮟ ╣
   rotate: false
-  xy: 1448, 204
+  xy: 1488, 204
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮟ ╦
   rotate: false
-  xy: 1488, 204
+  xy: 1408, 124
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮟ ╩
   rotate: false
-  xy: 1408, 164
+  xy: 1528, 204
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮟ ▄
   rotate: false
-  xy: 1408, 124
+  xy: 1448, 124
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮟ ▨⋖
   rotate: false
-  xy: 1448, 164
+  xy: 1488, 164
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮟ ⩓
   rotate: false
-  xy: 1448, 124
+  xy: 1568, 204
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/river/⮟ ⩔
   rotate: false
-  xy: 1488, 164
+  xy: 1608, 204
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/waterfront/◢
   rotate: false
-  xy: 1808, 244
+  xy: 1928, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/waterfront/◣
   rotate: false
-  xy: 1888, 244
+  xy: 2008, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/waterfront/◤
   rotate: false
-  xy: 1968, 244
+  xy: 1688, 208
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/waterfront/◥
   rotate: false
-  xy: 1528, 208
+  xy: 1768, 208
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/waterfront/◸
   rotate: false
-  xy: 1608, 208
+  xy: 648, 148
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/waterfront/◹
   rotate: false
-  xy: 608, 148
+  xy: 728, 116
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/waterfront/◺
   rotate: false
-  xy: 688, 138
+  xy: 808, 116
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/waterfront/◿
   rotate: false
-  xy: 768, 116
+  xy: 888, 116
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/waterline/◢
   rotate: false
-  xy: 1848, 244
+  xy: 1968, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/waterline/◣
   rotate: false
-  xy: 1928, 244
+  xy: 1648, 208
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/waterline/◤
   rotate: false
-  xy: 2008, 244
+  xy: 1728, 208
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/waterline/◥
   rotate: false
-  xy: 1568, 208
+  xy: 608, 148
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/waterline/◸
   rotate: false
-  xy: 1648, 208
+  xy: 688, 138
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/waterline/◹
   rotate: false
-  xy: 648, 148
+  xy: 768, 116
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/waterline/◺
   rotate: false
-  xy: 728, 116
+  xy: 848, 116
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Tiles/waterline/◿
   rotate: false
-  xy: 808, 116
+  xy: 928, 168
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
@@ -3871,6 +3843,13 @@ TileSets/Ultima/Units/Bard
   orig: 32, 32
   offset: 0, 0
   index: -1
+TileSets/Ultima/Tiles/editor/units/Editor unit 7
+  rotate: false
+  xy: 1620, 404
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
 TileSets/Ultima/Units/Bard2
   rotate: false
   xy: 1660, 404
@@ -3943,175 +3922,210 @@ TileSets/Ultima/Units/Units/Helicopter Gunship4
   index: -1
 TileSets/Ultima/Units/EmbarkedUnit-Adventurer
   rotate: false
-  xy: 1068, 324
+  xy: 1028, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/EmbarkedUnit-Adventurer2
   rotate: false
-  xy: 1068, 324
+  xy: 1028, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/EmbarkedUnit-Adventurer3
   rotate: false
-  xy: 1108, 324
+  xy: 1068, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/EmbarkedUnit-Avatar
   rotate: false
-  xy: 1108, 324
+  xy: 1068, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/EmbarkedUnit-Adventurer4
   rotate: false
-  xy: 1148, 324
+  xy: 1108, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/EmbarkedUnit-Avatar4
   rotate: false
-  xy: 1148, 324
+  xy: 1108, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/EmbarkedUnit-Avatar2
   rotate: false
-  xy: 1188, 324
+  xy: 1148, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/EmbarkedUnit-Avatar3
   rotate: false
+  xy: 1188, 324
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+TileSets/Ultima/Units/EmbarkedUnit-Beholder
+  rotate: false
   xy: 1228, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
-TileSets/Ultima/Units/EmbarkedUnit-Squid
+TileSets/Ultima/Units/EmbarkedUnit-Dragon
   rotate: false
-  xy: 1588, 324
+  xy: 1428, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
-TileSets/Ultima/Units/EmbarkedUnit-Troll
+TileSets/Ultima/Units/EmbarkedUnit-Ettin
   rotate: false
-  xy: 1628, 324
+  xy: 1468, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
-TileSets/Ultima/Units/EmbarkedUnit-Troll2
+TileSets/Ultima/Units/EmbarkedUnit-Orc
   rotate: false
   xy: 1668, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
-TileSets/Ultima/Units/EmbarkedUnit-Troll3
+TileSets/Ultima/Units/EmbarkedUnit-Snake
   rotate: false
   xy: 1708, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
-TileSets/Ultima/Units/EmbarkedUnit-Troll4
+TileSets/Ultima/Units/EmbarkedUnit-Troll
   rotate: false
   xy: 1748, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
-TileSets/Ultima/Units/Ettin
+TileSets/Ultima/Units/EmbarkedUnit-Troll2
+  rotate: false
+  xy: 1788, 324
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+TileSets/Ultima/Units/EmbarkedUnit-Troll3
   rotate: false
   xy: 1828, 324
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+TileSets/Ultima/Units/EmbarkedUnit-Troll4
+  rotate: false
+  xy: 1868, 324
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+TileSets/Ultima/Units/Ettin
+  rotate: false
+  xy: 1948, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Rocket Artillery4
   rotate: false
-  xy: 1828, 324
+  xy: 1948, 324
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+TileSets/Ultima/Units/Fighter
+  rotate: false
+  xy: 568, 212
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+TileSets/Ultima/Units/Fighter2
+  rotate: false
+  xy: 608, 348
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+TileSets/Ultima/Units/Fighter3
+  rotate: false
+  xy: 648, 348
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+TileSets/Ultima/Units/Fighter4
+  rotate: false
+  xy: 568, 348
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Magical seahorse
   rotate: false
-  xy: 728, 236
+  xy: 808, 236
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Orc
   rotate: false
-  xy: 1368, 284
+  xy: 1568, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Tank4
   rotate: false
-  xy: 1368, 284
+  xy: 1568, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Peasant
   rotate: false
-  xy: 1408, 284
+  xy: 1608, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Settler-Modern era
   rotate: false
-  xy: 1408, 284
-  size: 32, 32
-  orig: 32, 32
-  offset: 0, 0
-  index: -1
-TileSets/Ultima/Units/Ranger2
-  rotate: false
-  xy: 1488, 284
-  size: 32, 32
-  orig: 32, 32
-  offset: 0, 0
-  index: -1
-TileSets/Ultima/Units/Ranger3
-  rotate: false
-  xy: 1528, 284
-  size: 32, 32
-  orig: 32, 32
-  offset: 0, 0
-  index: -1
-TileSets/Ultima/Units/Ranger4
-  rotate: false
-  xy: 1568, 284
+  xy: 1608, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Sea serpent
   rotate: false
-  xy: 768, 196
+  xy: 848, 196
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Snake
   rotate: false
-  xy: 608, 188
+  xy: 688, 178
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
@@ -4125,14 +4139,21 @@ TileSets/Ultima/Units/Splat
   index: -1
 TileSets/Ultima/Units/Squid
   rotate: false
-  xy: 688, 178
+  xy: 768, 156
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+TileSets/Ultima/Units/Squid2
+  rotate: false
+  xy: 808, 156
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Troll
   rotate: false
-  xy: 1248, 244
+  xy: 1368, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
@@ -4230,294 +4251,294 @@ TileSets/Ultima/Units/Units/EmbarkedUnit-Civilian-Modern era4
   index: -1
 TileSets/Ultima/Units/Units/EmbarkedUnit-Military-Modern era
   rotate: false
-  xy: 1428, 324
+  xy: 1508, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/EmbarkedUnit-Military-Modern era2
   rotate: false
-  xy: 1468, 324
+  xy: 1548, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/EmbarkedUnit-Military-Modern era3
   rotate: false
-  xy: 1508, 324
+  xy: 1588, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/EmbarkedUnit-Military-Modern era4
   rotate: false
-  xy: 1548, 324
+  xy: 1628, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Skiff2
   rotate: false
-  xy: 1548, 324
+  xy: 1628, 324
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Giant Death Robot
   rotate: false
-  xy: 648, 348
+  xy: 568, 268
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Giant Death Robot3
   rotate: false
-  xy: 568, 348
+  xy: 608, 268
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Giant Death Robot4
   rotate: false
-  xy: 688, 338
+  xy: 648, 268
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Great General
   rotate: false
-  xy: 688, 298
+  xy: 688, 218
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Helicopter Gunship
   rotate: false
-  xy: 568, 268
+  xy: 728, 316
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Helicopter Gunship2
   rotate: false
-  xy: 608, 268
+  xy: 768, 316
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Helicopter Gunship3
   rotate: false
-  xy: 648, 268
+  xy: 728, 276
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Mechanized Infantry
   rotate: false
-  xy: 768, 236
+  xy: 848, 236
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Troll2
   rotate: false
-  xy: 768, 236
+  xy: 848, 236
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Mechanized Infantry2
   rotate: false
-  xy: 808, 276
+  xy: 888, 276
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Troll3
   rotate: false
-  xy: 808, 276
+  xy: 888, 276
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Mechanized Infantry4
   rotate: false
-  xy: 888, 316
+  xy: 888, 236
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Missile Cruiser
   rotate: false
-  xy: 808, 236
+  xy: 928, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Missile Cruiser4
   rotate: false
-  xy: 848, 276
+  xy: 968, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Ship2
   rotate: false
-  xy: 848, 276
+  xy: 968, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Mobile SAM
   rotate: false
-  xy: 848, 236
+  xy: 1008, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Mobile SAM3
   rotate: false
-  xy: 888, 276
+  xy: 1048, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Mobile SAM4
   rotate: false
-  xy: 888, 236
+  xy: 1088, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Modern Armor
   rotate: false
-  xy: 928, 284
+  xy: 1128, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Modern Armor3
   rotate: false
-  xy: 968, 284
+  xy: 1168, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Nuclear Submarine
   rotate: false
-  xy: 1208, 284
+  xy: 1408, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Rocket Artillery
   rotate: false
-  xy: 1728, 284
+  xy: 1808, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Rocket Artillery2
   rotate: false
-  xy: 1768, 284
+  xy: 1848, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Rocket Artillery3
   rotate: false
-  xy: 1808, 284
+  xy: 1888, 284
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Settler
   rotate: false
-  xy: 808, 196
+  xy: 888, 196
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Submarine
   rotate: false
-  xy: 808, 156
+  xy: 968, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Tank
   rotate: false
-  xy: 968, 244
+  xy: 1088, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Tank2
   rotate: false
-  xy: 1008, 244
+  xy: 1128, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Tank3
   rotate: false
-  xy: 1048, 244
+  xy: 1168, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Worker
   rotate: false
-  xy: 1528, 248
+  xy: 1648, 248
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Worker-Modern era
   rotate: false
-  xy: 1528, 248
+  xy: 1648, 248
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Worker2
   rotate: false
-  xy: 1568, 248
+  xy: 1688, 248
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Worker2-Modern era
   rotate: false
-  xy: 1568, 248
+  xy: 1688, 248
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Worker3
   rotate: false
-  xy: 1608, 248
+  xy: 1728, 248
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Worker3-Modern era
   rotate: false
-  xy: 1608, 248
+  xy: 1728, 248
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Worker4
   rotate: false
-  xy: 1648, 248
+  xy: 1768, 248
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/Ultima/Units/Units/Worker4-Modern era
   rotate: false
-  xy: 1648, 248
+  xy: 1768, 248
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
@@ -4531,7 +4552,7 @@ TileSets/Ultima/Units/Whirlpool
   index: -1
 TileSets/Ultima/Units/Whirlpool2
   rotate: false
-  xy: 1448, 244
+  xy: 1568, 244
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
@@ -4552,14 +4573,14 @@ UnitIcons/Avatar riding Magic carpet
   index: -1
 UnitIcons/Avatar2
   rotate: false
-  xy: 1528, 184
+  xy: 1488, 140
   size: 16, 16
   orig: 16, 16
   offset: 0, 0
   index: -1
 UnitIcons/Avatar3
   rotate: false
-  xy: 1488, 140
+  xy: 1528, 180
   size: 16, 16
   orig: 16, 16
   offset: 0, 0
