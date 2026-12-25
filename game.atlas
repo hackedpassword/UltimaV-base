@@ -4060,7 +4060,21 @@ TileSets/Ultima/Units/Fighter
   orig: 32, 32
   offset: 0, 0
   index: -1
+TileSets/Ultima/Units/Ranger
+  rotate: false
+  xy: 568, 212
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
 TileSets/Ultima/Units/Fighter2
+  rotate: false
+  xy: 608, 348
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+TileSets/Ultima/Units/Ranger2
   rotate: false
   xy: 608, 348
   size: 32, 32
@@ -4074,7 +4088,21 @@ TileSets/Ultima/Units/Fighter3
   orig: 32, 32
   offset: 0, 0
   index: -1
+TileSets/Ultima/Units/Ranger3
+  rotate: false
+  xy: 648, 348
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
 TileSets/Ultima/Units/Fighter4
+  rotate: false
+  xy: 568, 348
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+TileSets/Ultima/Units/Ranger4
   rotate: false
   xy: 568, 348
   size: 32, 32
