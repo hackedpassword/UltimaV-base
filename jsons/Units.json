@@ -35,6 +35,8 @@
 			"Base form",
 			// Unciv bug: transforming before settling first city reveals the entire map. Moving ability to initial form.
 			"Founds a new city <in tiles without [Vegetation]> <once>",  // game requires one unit having settler ability. modify later
+			"Can build [Repair Hut] improvements on tile",
+			"Can build [Repair Village] improvements on tile",
 			"Can move after attacking",],				// Each form has its own sprite, making forms visual! Kinda like manual animation too.
 		"civilopediaText": [  // Formatting bulk entries is messy in json to look right in civilopedia
 			{
