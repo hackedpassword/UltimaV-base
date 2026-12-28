@@ -407,8 +407,8 @@ _ _____
 		"row": 7,			
 		"uniques": ["This Promotion is free",
 			"Not shown on world screen",
-			"May capture killed [Monster] units",  // what's the functional difference between these two?
-			"When defeating a [Monster] unit, earn [5] Gold and recruit it",
+			"May capture killed [Barbarian] units",  // what's the functional difference between these two?
+			"When defeating a [Barbarian] unit, earn [5] Gold and recruit it",
 		],
 	},
 
