@@ -112,8 +112,6 @@ _ _____
 			"Not shown on world screen",
 			"[This Unit] gains the [Moongate travel] promotion <in [Moongate] tiles> <upon entering a [Moongate portal] tile>",
 			"[This Unit] gains [20] XP <upon defeating a [Troll] unit>",  // testing
-			//"When defeating a [Monster] unit, earn [5] Gold and recruit it",
-			//"[-1] Movement <for [Party member] units> <upon entering a [River] tile>",
 		],
 	},
 
@@ -293,6 +291,8 @@ _ _____
 			"Free [Galley] appears <for units with [Boarding galley]> <in tiles adjacent to [Dock] tiles>",
 			//"Only available <when adjacent to a [Galley] unit>",
 			"Can transform to [Avatar on Galley] <when adjacent to a [Galley] unit> <for all movement>",
+			//"[-1] Movement <for [Sea vehicle] units> <upon entering a [River] tile>",
+		
 		],
 	},
 /*	{
@@ -391,12 +391,22 @@ _ _____
 
 
 //// Other groups ////
-        {
+	{
 		"name": "Monster defaults",
 		"column": 9,
 		"row": 0,			
 		"uniques": [
-
+			"Free [Splat] appears <upon being defeated>",
+			"[This Unit] is destroyed <upon being defeated>",
+		],
+	},
+	{
+		"name": "Slayer",
+		"column": 9,
+		"row": 1,			
+		"uniques": [  // what's the functional difference between these two?
+			"May capture killed [Monster] units",
+			"When defeating a [Monster] unit, earn [5] Gold and recruit it",
 		],
 	},
 
