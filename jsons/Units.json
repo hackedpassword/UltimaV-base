@@ -598,12 +598,8 @@ Avatar4: Melee, additional attack",
 		"name": "Splat",
 		"unitType": "non Unit",
 		"movement": 0,
-		"strength": 1,
 		"uniques": [
 			"Cannot move",
-			"Self-destructs when attacking",
-			"[-1] HP when healing",
-			"Invisible to non-adjacent units <upon turn end>",
 		],
 	},
 
