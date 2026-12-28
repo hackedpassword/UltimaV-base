@@ -1,6 +1,7 @@
 {
 	"name": "Global uniques",
 	"uniques": [
-		
+		"Cities are razed [10] times as fast",
+		// "Land units may cross [Ice] tiles after the first [Avatar] is earned",  // applies to water units too :p
 	]
 }

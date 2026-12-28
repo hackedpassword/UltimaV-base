@@ -99,7 +99,7 @@
         	"gold": 0,
 		"movementCost": 1,
 		"uniques": ["Has an elevation of [0] for visibility calculations",  // lower than land
-			"Water",
+			"Coastal Water", "Coast", "Water",
 		],
 		"RGB": [0, 0, 170]  // make sure RGB's are set for newgame/minimap preview
 	},
@@ -442,6 +442,7 @@
 			"Comment [Path] <hidden from users>",
 			"Comment [Landmark] <hidden from users>",
 			"Comment [Bridge] <hidden from users>",
+			"Comment [Party member] <hidden from users>",
 		],
 	},
 
@@ -1438,8 +1439,17 @@
 		"uniques": []
 	},
 
-
-
+	{
+		"name": "Ice",
+		"type": "TerrainFeature",
+		"impassable": true,
+		"movementCost": 1,
+		"overrideStats": false,
+		"unbuildable": true,
+		"occursOn": ["River","Coast","Coast shore"],
+		"uniques": [
+		],
+	},
 
 
 // // // // // // // // // // // // // ///

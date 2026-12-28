@@ -1,4 +1,15 @@
-[  // Mostly representative abilities, good for now
+[
+	/* The following techniques are advanced. That's all for now.
+
+	Notes:
+		unique: "Can enter ice tiles",  // substitute hack to disallow ocean units entering River
+			..except this doesn't work. Attempted to allow land units to enter ice, added the Ice label to River. Result: Ice is
+			a hardcoded terrain, demands Water units. Not exactly sure how to deny access to a TF atm, thought this would work.
+
+	*/
+
+
+// Mostly representative abilities, good for now
 
 /* Promo positioning map
 
@@ -38,9 +49,9 @@ _ _____
 		"name": "Init party member",
 		"column": 0,	// down y-axis
 		"row": 10,	// across x-axis
-		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Fighters","Wizards"],
 		"uniques": ["Only available <for units with [Init party member]>",
-			"Only available <for [Base form] units>"
+			"Only available <for [Base form] units>",
 			"This Promotion is free <for [Base form] units>",
 			"Not shown on world screen",
 			"[This Unit] gains the [Status] promotion",
@@ -48,6 +59,7 @@ _ _____
 			"[This Unit] gains the [Equipment] promotion",
 			"[This Unit] gains the [Items] promotion",
 			"[This Unit] gains the [Actions] promotion",
+			"Unavailable <for units without [Init party member]>",
 			"[This Unit] loses the [Init party member] promotion",
 		],
 	}
@@ -56,19 +68,19 @@ _ _____
 		"name": "Status",  // An aggregator status triggerer
 		"column": 2,
 		"row": 0,
-		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Fighters","Wizards"],
 		"uniques": ["This Promotion is free",
 			"Not shown on world screen",
+			"Party member",
 			"[This Unit] gains the [Poisoned] status for [10] turn(s) <in [Swamp] tiles> <with [40]% chance>",
 			"[This Unit] loses the [Poisoned] status <in [Hut] tiles>",  // test scenario
-			"[This Unit] is destroyed <upon losing the [yerded] status>",  // test
- 	],
+ 		],
 	},{
 		"name": "Skills",
 		"prerequisites": ["Status"],
 		"column": 2,
 		"row": 1,
-		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Fighters","Wizards"],
 		"uniques": ["This Promotion is free",
 			"Not shown on world screen",
 		],
@@ -77,7 +89,7 @@ _ _____
 		"prerequisites": ["Skills"],
 		"column": 2,
 		"row": 2,
-		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Fighters","Wizards"],
 		"uniques": ["This Promotion is free",
 			"Not shown on world screen",
 		],
@@ -86,7 +98,7 @@ _ _____
 		"prerequisites": ["Equipment"],
 		"column": 2,
 		"row": 3,
-		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Fighters","Wizards"],
 		"uniques": ["This Promotion is free",
 			"Not shown on world screen",
 		],
@@ -95,11 +107,13 @@ _ _____
 		"prerequisites": ["Items"],
 		"column": 2,
 		"row": 4,
-		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Fighters","Wizards"],
 		"uniques": ["This Promotion is free",
 			"Not shown on world screen",
 			"[This Unit] gains the [Moongate travel] promotion <in [Moongate] tiles> <upon entering a [Moongate portal] tile>",
 			"[This Unit] gains [20] XP <upon defeating a [Troll] unit>",  // testing
+			//"When defeating a [Monster] unit, earn [5] Gold and recruit it",
+			//"[-1] Movement <for [Party member] units> <upon entering a [River] tile>",
 		],
 	},
 
@@ -112,10 +126,12 @@ _ _____
 		"row": 5,
 		"unitTypes": ["Avatars"],
 		"uniques": ["This Promotion is free",
+			"Not shown on world screen",
 			"Free [Bard] appears <in [Hut] tiles> <once>",  // appearance shunt
 			"Free [Adventurer] appears <in [Village] tiles> <once>",
 			"Free [Ranger] appears <in [Hut] tiles> <once>",
-			//"Free [Knight] appears <in [Village] tiles> <once>",
+			"Free [Fighter] appears <in [Village] tiles> <once>",
+			"Free [Wizard] appears <in [Holy site] tiles> <once>",
 		],
 	},
 	{
@@ -125,10 +141,7 @@ _ _____
 		"row": 6,
 		"unitTypes": ["Avatars","Wizards"],  // tbd
 		"uniques": ["This Promotion is free",
-			"Free [Bard] appears <in [Hut] tiles> <once>",  // appearance shunt
-			"Free [Adventurer] appears <in [Village] tiles> <once>",
-			"Free [Ranger] appears <in [Hut] tiles> <once>",
-			//"Free [Knight] appears <in [Village] tiles> <once>",
+			"Not shown on world screen",
 		],
 	},
 
@@ -138,7 +151,7 @@ _ _____
 		"name": "Level 0",
 		"column": 1,
 		"row": 0,
-		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Fighters","Wizards"],
 		"uniques": ["Only available <for units with [Level 0]>",
 			"This Promotion is free <for [Base form] units>",
 			"Unavailable <for [Alt form] units>",  // Prevents transformation side-stepping internal status flags
@@ -151,7 +164,7 @@ _ _____
 		"prerequisites": ["Level 0"],
 		"column": 1,
 		"row": 1,
-		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Fighters","Wizards"],
 		"uniques": ["Only available <for units with [Level 1]>",
 			"Not shown on world screen",// <for units without [Level 1]>",
 			"This Promotion is free <when adjacent to a [Apparition] unit> <for units with [Level 0]>",
@@ -166,7 +179,7 @@ _ _____
 		"prerequisites": ["Level 1"],
 		"column": 1,
 		"row": 2,
-		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Fighters","Wizards"],
 		"uniques": ["Only available <for units with [Level 0]>",
 			"Not shown on world screen",// <for units without [Level 1]>",
 			"This Promotion is free <when adjacent to a [Apparition] unit> <for units with [Level 1]>",
@@ -179,7 +192,7 @@ _ _____
 		"prerequisites": ["Level 2"],
 		"column": 1,
 		"row": 3,
-		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Fighters","Wizards"],
 		"uniques": ["Only available <for units with [Level 3]>",
 			"Not shown on world screen",// <for units without [Level 1]>",
 			"[This Unit] loses the [Level 1] promotion",
@@ -190,7 +203,7 @@ _ _____
 		"prerequisites": ["Level 3"],
 		"column": 1,
 		"row": 4,
-		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Fighters","Wizards"],
 		"uniques": ["Only available <for units with [Level 4]>",
 			"Not shown on world screen",// <for units without [Level 1]>",
 			"[This Unit] loses the [Level 1] promotion",
@@ -201,7 +214,7 @@ _ _____
 		"prerequisites": ["Level 4"],
 		"column": 1,
 		"row": 5,
-		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Fighters","Wizards"],
 		"uniques": ["Only available <for units with [Level 5]>",
 			"Not shown on world screen",// <for units without [Level 1]>",
 			"[This Unit] loses the [Level 1] promotion",
@@ -212,7 +225,7 @@ _ _____
 		"prerequisites": ["Level 5"],
 		"column": 1,
 		"row": 6,
-		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Fighters","Wizards"],
 		"uniques": ["Only available <for units with [Level 6]>",
 			"Not shown on world screen",// <for units without [Level 1]>",
 			"[This Unit] loses the [Level 1] promotion",
@@ -223,7 +236,7 @@ _ _____
 		"prerequisites": ["Level 6"],
 		"column": 1,
 		"row": 7,
-		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Fighters","Wizards"],
 		"uniques": ["Only available <for units with [Level 7]>",
 			"Not shown on world screen",// <for units without [Level 1]>",
 			"[This Unit] loses the [Level 1] promotion",
@@ -234,7 +247,7 @@ _ _____
 		"prerequisites": ["Level 7"],
 		"column": 1,
 		"row": 8,
-		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Wizards"],
+		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Fighters","Wizards"],
 		"uniques": ["Only available <for units with [Level 8]>",
 			"Not shown on world screen",// <for units without [Level 1]>",
 			"[This Unit] loses the [Level 1] promotion",
@@ -373,6 +386,17 @@ _ _____
 		"row": 2,			
 		"uniques": [
 		  "[+1] Movement <in [features/Grass] tiles>",
+		],
+	},
+
+
+//// Other groups ////
+        {
+		"name": "Monster defaults",
+		"column": 9,
+		"row": 0,			
+		"uniques": [
+
 		],
 	},
 

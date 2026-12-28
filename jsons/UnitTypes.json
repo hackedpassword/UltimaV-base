@@ -58,6 +58,18 @@
 		],
 	},
 	{
+		"name": "Fighters",
+		"movementType": "Land", 
+		"uniques": ["[This Unit] gains the [Init party member] promotion",
+			"Player",
+			"[This Unit] gains the [Status] promotion",
+			"[This Unit] gains the [Open terrain] promotion <upon entering a [Farm] tile>",
+			"Never appears as a Barbarian unit",
+			"Cannot be purchased",
+			"Unbuildable",
+		],
+	},
+	{
 		"name": "Rangers",
 		"movementType": "Land", 
 		"uniques": ["[This Unit] gains the [Init party member] promotion",
@@ -98,27 +110,29 @@
 
 // Enemies
 	{
-		"name": "Monster",
+		"name": "Monster",  // generic land class
 		"movementType": "Land",
 		"uniques": [
 			"Cannot be purchased",
-			//"Unbuildable",  // Activate to turn off monster spawns
+			"[This Unit] gains the [Monster defaults] promotion",
 			"Double movement in [Woods]",
+			//"Unbuildable",  // Activate to turn off monster spawns
 		]
 	},
 	{
-		"name": "Sea Monster",
+		"name": "Sea Monster",  // generic water class
 		"movementType": "Water",
 		"uniques": [
 			"Cannot be purchased",
-			//"Unbuildable",  // Activate to turn off monster spawns
 			"Double movement in [Rough Ocean]",
+			//"Unbuildable",  // Activate to turn off monster spawns
 		]
 	},
 	{
 		"name": "Trolls",
 		"movementType": "Land",
 		"uniques": [
+			"[This Unit] gains the [Monster defaults] promotion",
 			"[This Unit] gains the [yerded] status for [4] turn(s)",
 			// Let's see if a status is removed then re-added every turn
 			"[This Unit] is destroyed <upon losing the [yerded] status>",

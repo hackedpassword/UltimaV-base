@@ -46,11 +46,11 @@
 				"cost": 1,
 				"row": 1,
 				"prerequisites": ["Motivation"],
-				"uniques": ["Enables embarkation for land units"],
+				"uniques": ["Level 0"],
 			},
 		],
 	},
-	{
+/*	{
 		"columnNumber": 3,
 		"era": "Level 1 Discipline",
 		"techCost": 2,
@@ -62,8 +62,8 @@
 				"cost": 1,
 				"row": 1,
 				"prerequisites": ["Concept Level 0"],
-				"uniques": ["Enables embarkation for land units"],
+				"uniques": ["Level 1"],
 			},
 		],
-	},
+	},*/
 ]
