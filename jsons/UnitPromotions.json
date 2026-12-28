@@ -83,6 +83,7 @@ _ _____
 		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Fighters","Wizards"],
 		"uniques": ["This Promotion is free",
 			"Not shown on world screen",
+			"[This Unit] gains the [Slayer] promotion",
 		],
 	},{
 		"name": "Equipment",
@@ -402,10 +403,11 @@ _ _____
 	},
 	{
 		"name": "Slayer",
-		"column": 9,
-		"row": 1,			
-		"uniques": [  // what's the functional difference between these two?
-			"May capture killed [Monster] units",
+		"column": 2,
+		"row": 7,			
+		"uniques": ["This Promotion is free",
+			"Not shown on world screen",
+			"May capture killed [Monster] units",  // what's the functional difference between these two?
 			"When defeating a [Monster] unit, earn [5] Gold and recruit it",
 		],
 	},
