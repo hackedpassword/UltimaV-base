@@ -600,9 +600,19 @@ Avatar4: Melee, additional attack",
 		"movement": 0,
 		"uniques": [
 			"Cannot move",
+			"Cannot attack",
 		],
 	},
-
+	{	// ongoing work to turn killed things into corpses or whatever
+		"name": "Corpse",
+		"unitType": "non Unit",
+		"movement": 0,
+		"uniques": [
+			"Cannot move",
+			"Cannot attack",
+		],
+	},
+			
 // <3 thy modhax
 	{   // this will be an air unit, intended to be transferred to a party member, granting buffs to the carrying unit upon sacrifice
 		"name": "Bestow virtue",
