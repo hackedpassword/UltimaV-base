@@ -110,9 +110,10 @@
 
 // Enemies
 	{
-		"name": "Monster",  // generic land class
+		"name": "Monster",  // generic land enemy class
 		"movementType": "Land",
 		"uniques": [
+			"Only available <every [5] turns>",
 			"Cannot be purchased",
 			"[This Unit] gains the [Monster defaults] promotion",
 			"Double movement in [Woods]",
@@ -120,21 +121,21 @@
 		]
 	},
 	{
-		"name": "Sea Monster",  // generic water class
+		"name": "Sea Monster",  // generic water enemy class
 		"movementType": "Water",
 		"uniques": [
+			"Only available <every [3] turns>",
 			"Cannot be purchased",
 			"Double movement in [Rough Ocean]",
-			//"Unbuildable",  // Activate to turn off monster spawns
 		]
 	},
 	{
 		"name": "Trolls",
 		"movementType": "Land",
 		"uniques": [
+			"Only available <every [2] turns>",
 			"[This Unit] gains the [Monster defaults] promotion",
-			"[This Unit] gains the [yerded] status for [4] turn(s)",
-			// Let's see if a status is removed then re-added every turn
+			"[This Unit] gains the [yerded] status for [4] turn(s) <upon turn start>",
 			"[This Unit] is destroyed <upon losing the [yerded] status>",
 			"Cannot be purchased",
 			"Double movement in [Brush]",

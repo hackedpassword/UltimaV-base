@@ -13,8 +13,8 @@
 
 /* Promo positioning map
 
-C Row->
-_ _____
+Col|Row->
+_|_____
 0|[0-9:..]		 [10:Init party member]
   {0-9:Active status(s)} {10+:temp promos} 
 
@@ -72,7 +72,7 @@ _ _____
 		"uniques": ["This Promotion is free",
 			"Not shown on world screen",
 			"Party member",
-			"[This Unit] gains the [Poisoned] status for [10] turn(s) <in [Swamp] tiles> <with [40]% chance>",
+			"[This Unit] gains the [Poisoned] status for [7] turn(s) <with [20]% chance> <upon ending a turn in a [Swamp] tile>",
 			"[This Unit] loses the [Poisoned] status <in [Hut] tiles>",  // test scenario
  		],
 	},{
@@ -83,7 +83,7 @@ _ _____
 		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Fighters","Wizards"],
 		"uniques": ["This Promotion is free",
 			"Not shown on world screen",
-			"[This Unit] gains the [Slayer] promotion",
+			"[This Unit] gains the [Moongate travel] promotion <in [Moongate] tiles> <upon entering a [Moongate portal] tile>",
 		],
 	},{
 		"name": "Equipment",
@@ -111,8 +111,8 @@ _ _____
 		"unitTypes": ["Avatars","Adventurers","Bards","Rangers","Fighters","Wizards"],
 		"uniques": ["This Promotion is free",
 			"Not shown on world screen",
-			"[This Unit] gains the [Moongate travel] promotion <in [Moongate] tiles> <upon entering a [Moongate portal] tile>",
 			"[This Unit] gains [20] XP <upon defeating a [Troll] unit>",  // testing
+			"[This Unit] gains the [Slayer] promotion",
 		],
 	},
 
@@ -319,18 +319,31 @@ _ _____
 
 //// Status promo group ////
 	{
-		"name": "Poisoned",
+		"name": "Poisoned",  // currently can be cured immediately if on hut and changes forms
 		"column": 0,
 		"row": 2,
-		"uniques": [
+		"uniques": ["This Promotion is free",
+			"[This Unit] takes [6] damage <upon turn end>",
+			"[This Unit] loses [1] movement <with [33]% chance> <upon turn start>",  // dunno if works yet
 		],
 	},
 	{
 		"name": "yerded",  // crowd control during testing
 		"column": 8,  // temp positioning
 		"row": 10,
-		"uniques": [
+		"uniques": ["This Promotion is free",
 			"[This Unit] is destroyed <upon losing the [yerded] status>",
+			"[This Unit] is destroyed <upon losing the [yerded] promotion>",
+			//"[This Unit] gains the [yerded killa] promotion",
+		],
+	},
+	{
+		"name": "yerded killa",  // crowd control during testing
+		"column": 8,
+		"row": 11,
+		"uniques": ["This Promotion is free",
+			"[This Unit] is destroyed <upon losing the [yerded] status>",
+			"[This Unit] is destroyed <upon losing the [yerded] promotion>",
 		],
 	},
 
@@ -396,13 +409,13 @@ _ _____
 		"name": "Monster defaults",
 		"column": 9,
 		"row": 0,			
-		"uniques": [
+		"uniques": ["This Promotion is free",
 			"Free [Splat] appears <upon being defeated>",
 			"[This Unit] is destroyed <upon being defeated>",
 		],
 	},
 	{
-		"name": "Slayer",  // several modifications to make yet, but it works =)
+		"name": "Slayer",
 		"column": 2,
 		"row": 7,			
 		"uniques": ["This Promotion is free",

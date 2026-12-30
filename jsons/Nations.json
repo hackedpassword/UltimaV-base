@@ -21,7 +21,7 @@
 		"innerColor": [59,16,16],  // [64,16,16],
 		"favoredReligion": "Valor",
 		"uniqueName": "Sun Never Sets",
-		"uniques": ["[+1] Movement <for [Water] units>"],
+		"uniques": ["[+2] Movement <for [Water] units>"],
 		"cities": ["Base camp", "Camp ᚪ","Camp ᛒ","Camp ᚳ","Camp ᛞ","Camp ᛖ"],  // Runic doesn't render in Android, temp shunt anyway
 		"spyNames": ["James", "Scarlett", "Mycroft", "Charlotte", "Gwendolyn", "Mr. Eks", "Dr. Grey", "Andrew", "Scott", "Anne"]
 	},

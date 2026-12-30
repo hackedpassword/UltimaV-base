@@ -597,22 +597,25 @@ Avatar4: Melee, additional attack",
 	{	// ongoing work to turn killed things into corpses or whatever
 		"name": "Splat",
 		"unitType": "non Unit",
+		"promotions": [],
 		"movement": 0,
 		"uniques": [
 			"Cannot move",
-			"Cannot attack",
+			"No Sight",
+			"[This Unit] gains the [yerded] status for [2] turn(s)",
 		],
 	},
-	{	// ongoing work to turn killed things into corpses or whatever
+	{
 		"name": "Corpse",
 		"unitType": "non Unit",
 		"movement": 0,
 		"uniques": [
 			"Cannot move",
-			"Cannot attack",
+			"No Sight",
+			"[This Unit] gains the [yerded] status for [2] turn(s)",
 		],
 	},
-			
+
 // <3 thy modhax
 	{   // this will be an air unit, intended to be transferred to a party member, granting buffs to the carrying unit upon sacrifice
 		"name": "Bestow virtue",
