@@ -72,6 +72,7 @@ _|_____
 		"uniques": ["This Promotion is free",
 			"Not shown on world screen",
 			"Party member",
+			"[This Unit] gains the [Thy Defeat] promotion <hidden from users>",
 			"[This Unit] gains the [Poisoned] status for [7] turn(s) <with [20]% chance> <upon ending a turn in a [Swamp] tile>",
 			"[This Unit] loses the [Poisoned] status <in [Hut] tiles>",  // test scenario
  		],
@@ -112,7 +113,7 @@ _|_____
 		"uniques": ["This Promotion is free",
 			"Not shown on world screen",
 			"[This Unit] gains [20] XP <upon defeating a [Troll] unit>",  // testing
-			"[This Unit] gains the [Slayer] promotion",
+			//"[This Unit] gains the [Slayer] promotion",
 		],
 	},
 
@@ -378,7 +379,7 @@ _|_____
 
 
 //// Skills promo group ////
-        {
+        {	// Some basic promos to grease these wheels, will handle properly later
 		"name": "Hero",
 		"column": 3,
 		"row": 0,			
@@ -407,23 +408,44 @@ _|_____
 //// Other groups ////
 	{
 		"name": "Monster defaults",
-		"column": 9,
+		"column": 90,
 		"row": 0,			
 		"uniques": ["This Promotion is free",
-			"Free [Splat] appears <upon being defeated>",
+			"Free [Splat] appears <upon being defeated> <for [Base form] units>",
+			"Free [Splat2] appears <upon being defeated> <for [2nd Form] units>",
+			"Free [Splat3] appears <upon being defeated> <for [3rd Form] units>",
+			"Free [Splat4] appears <upon being defeated> <for [4th Form] units>",
 			"[This Unit] is destroyed <upon being defeated>",
 		],
 	},
-	{
-		"name": "Slayer",
+
+
+	/* THY DEFEAT: We set up the ability to ressurrect fallen allies with this promo, which presently acts
+		as a general defeat/killed action. What's on deck:
+		- Getting "knocked" ala PUBG/etc, whereas an ally being "defeated" having <= 0HP would get a knocked
+			status and be accessible for healing for a few turns while incapacitated
+		- Dying or getting killed would be a unit-specific corpse acting the same as say `Avatar riding Magic Carpet`
+			so the corpse remains attached to the unit group and can be returned to Base form upon ressurrection
+		- Becoming loot-able as a corpse
+		- Decomposing into a lost corpse, no res possible
+		- Bury corpse via transform into a headstone, rename headstone to engraved text
+		One of the additionally cool options here is to leave corpses on the world map. We're not doing massive Civ-like
+		several-hundred unit battles, and, if a corpse is found amidst travels it might be able to be identified, at least
+		by Party (e.g. by civ).
+
+	*/
+	{	// Free unit appearing isn't the same as a terrain sprite random pool.
+		// Using simple per-form corpse sprite assignment.
+		"name": "Thy Defeat",
 		"column": 2,
 		"row": 7,			
 		"uniques": ["This Promotion is free",
 			"Not shown on world screen",
-			"Free [Corpse] appears <upon being defeated>",
+			"Free [Corpse] appears <upon being defeated> <for [Base form] units>",
+			"Free [Corpse2] appears <upon being defeated> <for [2nd Form] units>",
+			"Free [Corpse3] appears <upon being defeated> <for [3rd Form] units>",
+			"Free [Corpse4] appears <upon being defeated> <for [4th Form] units>",
 			"[This Unit] is destroyed <upon being defeated>",
-			//"May capture killed [Barbarian] units",  // what's the functional difference between these two?
-			//"When defeating a [Barbarian] unit, earn [5] Gold and recruit it",
 		],
 	},
 

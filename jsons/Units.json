@@ -1,4 +1,11 @@
 [
+
+/*
+// Notes
+  Unciv bug: Transforming before settling first city reveals the entire map. Workaround: Move ability to initial form.
+
+*/
+
 	{
 		"name": "Peasant",
 		"unitType": "Civilian",
@@ -21,7 +28,6 @@
 	},
 
 // Avatar block will be our json key-element template format
-	
 	{
 		"name": "Avatar",
 		"unitType": "Avatars",
@@ -32,27 +38,21 @@
 		"promotions": [],
 		"attackSound": "metalhit",
 		"uniques": ["Can transform to [Avatar2] <for [0] movement>",	// Innovation: Unit forms. Makes uniques swappable. Noisy, whatever.
-			"Base form", 
+			"Base form",						// Each form has its own sprite, making forms visual! Kinda like manual animation too.
 			// "Can pass through impassable tiles <in [River] tiles>",  // conditional won't take
-			// Unciv bug: transforming before settling first city reveals the entire map. Moving ability to initial form.
 			"Can build [Improvement] improvements on tiles",
 			"Founds a new city <in tiles without [Vegetation]> <once>",  // game requires one unit having settler ability. modify later
-			"Can move after attacking",],				// Each form has its own sprite, making forms visual! Kinda like manual animation too.
+			"Can move after attacking",
+		],
 
 		"civilopediaText": [  // Formatting bulk entries is messy in json to look right in civilopedia
-			{
-				"text": "Avatar forms",
-				"header": 1,
-			},
-			{
-				"text": "
-Avatar: Melee, can move after attacking, can set a camp
+			{	"text": "Avatar forms",
+				"header": 1,	},
+			{	"text": "Avatar: Melee, can move after attacking, can set a camp
 Avatar2: Melee, healing effects doubled
 Avatar3: Melee, stronger form
-Avatar4: Melee, additional attack",
-				//"link": "Unit/_",
-			},
-			//{ "separator": true },  // couple comment hold outs til completion
+Avatar4: Melee, additional attack",	},  // Yucky cpedia json paragraph style
+
 		],
 	},{
 		"name": "Avatar2",  // By swapping forms, the player is choosing character strategy. This takes no M, but matters at EoT.
@@ -61,7 +61,7 @@ Avatar4: Melee, additional attack",
 		"strength": 200,
 		"attackSound": "metalhit",
 		"uniques": ["Can transform to [Avatar3] <for [0] movement>",
-			"Alt form",
+			"Alt form", "2nd Form",
 			"All healing effects doubled",
 			"Will not be displayed in Civilopedia"],  // We'll list forms in cpedia later
 	},{
@@ -71,7 +71,7 @@ Avatar4: Melee, additional attack",
 		"strength": 200,
 		"attackSound": "metalhit",
 		"uniques": ["Can transform to [Avatar4] <for [0] movement>",
-			"Alt form",
+			"Alt form", "3rd Form",
 			"[+15] Strength",
        		"Will not be displayed in Civilopedia"]
 	},{
@@ -81,7 +81,7 @@ Avatar4: Melee, additional attack",
 		"strength": 200,
 		"attackSound": "metalhit",
 		"uniques": ["Can transform to [Avatar] <for [0] movement>",
-			"Alt form",
+			"Alt form", "4th Form",
 			"[1] additional attacks per turn",
 			"Will not be displayed in Civilopedia"]
 	},{
@@ -181,7 +181,7 @@ Avatar4: Melee, additional attack",
 		"strength": 70,
 		"attackSound": "metalhit",
 		"uniques": ["Can transform to [Adventurer3] <for [0] movement>",
-			"Alt form",
+			"Alt form", "2nd Form",
 			"Will not be displayed in Civilopedia"]
 	},{
 		"name": "Adventurer3",
@@ -190,7 +190,7 @@ Avatar4: Melee, additional attack",
 		"strength": 70,
 		"attackSound": "metalhit",
 		"uniques": ["Can transform to [Adventurer4] <for [0] movement>",
-			"Alt form",
+			"Alt form", "3rd Form",
 			"Will not be displayed in Civilopedia"]
 	},{
 		"name": "Adventurer4",
@@ -199,7 +199,7 @@ Avatar4: Melee, additional attack",
 		"strength": 70,
 		"attackSound": "metalhit",
 		"uniques": ["Can transform to [Adventurer] <for [0] movement>",
-			"Alt form",
+			"Alt form", "4th Form",
 			"Will not be displayed in Civilopedia"]
 	},
 
@@ -228,7 +228,7 @@ Avatar4: Melee, additional attack",
 		"rangedStrength": 100,
 		"attackSound": "crossbow",
 		"uniques": ["Can transform to [Bard3] <for [0] movement>",
-			"Alt form",
+			"Alt form", "2nd Form",
 			"Will not be displayed in Civilopedia"]
 	},{
 		"name": "Bard3",  // sniper mode
@@ -239,7 +239,7 @@ Avatar4: Melee, additional attack",
 		"rangedStrength": 60,
 		"attackSound": "crossbow",
 		"uniques": ["Can transform to [Bard4] <for [0] movement>",
-			"Alt form",
+			"Alt form", "3rd Form",
 			"Must set up to ranged attack",
 			"[+100] Strength <with [30]% chance>",  // a weak 65 point hit if not
 			"Will not be displayed in Civilopedia"]
@@ -250,7 +250,7 @@ Avatar4: Melee, additional attack",
 		"strength": 65,
 		"attackSound": "nonmetalhit",
 		"uniques": ["Can transform to [Bard] <for [0] movement>",
-			"Alt form",
+			"Alt form", "4th Form",
 			"[+15] Strength",
 			"Will not be displayed in Civilopedia"]
 	},
@@ -280,7 +280,7 @@ Avatar4: Melee, additional attack",
 		"rangedStrength": 100,
 		"attackSound": "crossbow",
 		"uniques": ["Can transform to [Fighter3] <for [0] movement>",
-			"Alt form",
+			"Alt form", "2nd Form",
 			"Will not be displayed in Civilopedia"]
 	},{
 		"name": "Fighter3",  // sniper mode
@@ -291,7 +291,7 @@ Avatar4: Melee, additional attack",
 		"rangedStrength": 60,
 		"attackSound": "crossbow",
 		"uniques": ["Can transform to [Fighter4] <for [0] movement>",
-			"Alt form",
+			"Alt form", "3rd Form",
 			"Must set up to ranged attack",
 			"[+100] Strength <with [30]% chance>",  // a weak 65 point hit if not
 			"Will not be displayed in Civilopedia"]
@@ -302,7 +302,7 @@ Avatar4: Melee, additional attack",
 		"strength": 65,
 		"attackSound": "nonmetalhit",
 		"uniques": ["Can transform to [Fighter] <for [0] movement>",
-			"Alt form",
+			"Alt form", "4th Form",
 			"[+15] Strength",
 			"Will not be displayed in Civilopedia"]
 	},
@@ -327,7 +327,7 @@ Avatar4: Melee, additional attack",
 		"strength": 100,
 		"attackSound": "nonmetalhit",
 		"uniques": ["Can transform to [Ranger3] <for [0] movement>",
-			"Alt form",
+			"Alt form", "2nd Form",
 			"Will not be displayed in Civilopedia"]
 	},{
 		"name": "Ranger3",
@@ -338,7 +338,7 @@ Avatar4: Melee, additional attack",
 		"rangedStrength": 95,  // ranged form
 		"attackSound": "throw",
 		"uniques": ["Can transform to [Ranger4] <for [0] movement>",
-			"Alt form",
+			"Alt form", "3rd Form",
 			"Will not be displayed in Civilopedia"]
 	},{
 		"name": "Ranger4",  // ranged form
@@ -349,7 +349,7 @@ Avatar4: Melee, additional attack",
 		"rangedStrength": 85,
 		"attackSound": "arrow",
 		"uniques": ["Can transform to [Ranger] <for [0] movement>",
-			"Alt form",
+			"Alt form", "4th Form",
 			"Will not be displayed in Civilopedia"]
 	},
 
@@ -378,7 +378,7 @@ Avatar4: Melee, additional attack",
 		"rangedStrength": 100,
 		"attackSound": "missile",
 		"uniques": ["Can transform to [Wizard3] <for [0] movement>",
-			"Alt form",
+			"Alt form", "2nd Form",
 			"Will not be displayed in Civilopedia"]
 	},{
 		"name": "Wizard3",  // sniper mode
@@ -389,7 +389,7 @@ Avatar4: Melee, additional attack",
 		"rangedStrength": 60,
 		"attackSound": "missile",
 		"uniques": ["Can transform to [Wizard4] <for [0] movement>",
-			"Alt form",
+			"Alt form", "3rd Form",
 			"Must set up to ranged attack",
 			"[+140] Strength <with [50]% chance>",  // a weak hit if not
 			"Will not be displayed in Civilopedia"]
@@ -400,7 +400,7 @@ Avatar4: Melee, additional attack",
 		"strength": 60,
 		"attackSound": "nonmetalhit",
 		"uniques": ["Can transform to [Wizard] <for [0] movement>",
-			"Alt form",
+			"Alt form", "4th Form",
 			"[+15] Strength",
 			"Will not be displayed in Civilopedia"]
 	},
@@ -432,7 +432,9 @@ Avatar4: Melee, additional attack",
 		"movement": 2,
 		"uniqueTo": "Barbarians",
 		"strength": 75,
-		"uniques": ["Can transform to [Troll2] <for [0] movement>"]  // what happens if we add a label like "Monster"?
+		"uniques": ["Can transform to [Troll2] <for [0] movement>",
+			 "Base form",
+		],
 	},{
 		"name": "Troll2",
 		"unitType": "Trolls",
@@ -440,6 +442,7 @@ Avatar4: Melee, additional attack",
 		"uniqueTo": "Barbarians",
 		"strength": 75,
 		"uniques": ["Can transform to [Troll3] <for [0] movement>",
+			"2nd Form",
 			"Will not be displayed in Civilopedia"]
 	},{
 		"name": "Troll3",
@@ -448,6 +451,7 @@ Avatar4: Melee, additional attack",
 		"uniqueTo": "Barbarians",
 		"strength": 75,
 		"uniques": ["Can transform to [Troll4] <for [0] movement>",
+			"3rd Form",
 			"Will not be displayed in Civilopedia"]
 	},{
 		"name": "Troll4",
@@ -456,6 +460,7 @@ Avatar4: Melee, additional attack",
 		"uniqueTo": "Barbarians",
 		"strength": 75,
 		"uniques": ["Can transform to [Troll] <for [0] movement>",
+			"4th Form",
 			"Will not be displayed in Civilopedia"]
 	},
 
@@ -594,8 +599,43 @@ Avatar4: Melee, additional attack",
 
 // Helper entities
 
-	{	// ongoing work to turn killed things into corpses or whatever
+	// ongoing work to turn killed things into corpses or whatever
+	{
 		"name": "Splat",
+		"unitType": "non Unit",
+		"promotions": [],
+		"movement": 0,
+		"uniques": [
+			// "Cannot attack",  // civilian unit can't anyway
+			"Cannot move",
+			"No Sight",
+			"[This Unit] gains the [yerded] status for [2] turn(s)",
+		],
+	},
+	{
+		"name": "Splat2",
+		"unitType": "non Unit",
+		"promotions": [],
+		"movement": 0,
+		"uniques": [
+			"Cannot move",
+			"No Sight",
+			"[This Unit] gains the [yerded] status for [2] turn(s)",
+		],
+	},
+	{
+		"name": "Splat3",
+		"unitType": "non Unit",
+		"promotions": [],
+		"movement": 0,
+		"uniques": [
+			"Cannot move",
+			"No Sight",
+			"[This Unit] gains the [yerded] status for [2] turn(s)",
+		],
+	},
+	{
+		"name": "Splat4",
 		"unitType": "non Unit",
 		"promotions": [],
 		"movement": 0,
@@ -607,6 +647,36 @@ Avatar4: Melee, additional attack",
 	},
 	{
 		"name": "Corpse",
+		"unitType": "non Unit",
+		"movement": 0,
+		"uniques": [
+			"Cannot move",
+			"No Sight",
+			"[This Unit] gains the [yerded] status for [2] turn(s)",
+		],
+	},
+	{
+		"name": "Corpse2",
+		"unitType": "non Unit",
+		"movement": 0,
+		"uniques": [
+			"Cannot move",
+			"No Sight",
+			"[This Unit] gains the [yerded] status for [2] turn(s)",
+		],
+	},
+	{
+		"name": "Corpse3",
+		"unitType": "non Unit",
+		"movement": 0,
+		"uniques": [
+			"Cannot move",
+			"No Sight",
+			"[This Unit] gains the [yerded] status for [2] turn(s)",
+		],
+	},
+	{
+		"name": "Corpse4",
 		"unitType": "non Unit",
 		"movement": 0,
 		"uniques": [

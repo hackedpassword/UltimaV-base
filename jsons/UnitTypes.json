@@ -39,6 +39,7 @@
 
 			"[This Unit] loses the [Boarding galley] promotion <in tiles not adjacent to [Grassland] tiles>",
 
+			//"When defeating a [Barbarian] unit, earn [5] Gold and recruit it",  // modchecker won't budge, how to use this?
 			"Never appears as a Barbarian unit",
 			"Cannot be purchased",
 			"Unbuildable",
