@@ -402,12 +402,12 @@ _ _____
 		],
 	},
 	{
-		"name": "Slayer",
+		"name": "Slayer",  // several modifications to make yet, but it works =)
 		"column": 2,
 		"row": 7,			
 		"uniques": ["This Promotion is free",
 			"Not shown on world screen",
-			"Free [Splat] appears <upon being defeated>",
+			"Free [Corpse] appears <upon being defeated>",
 			"[This Unit] is destroyed <upon being defeated>",
 			//"May capture killed [Barbarian] units",  // what's the functional difference between these two?
 			//"When defeating a [Barbarian] unit, earn [5] Gold and recruit it",
