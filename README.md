@@ -10,9 +10,11 @@
 
 # Newest updates
 
-## First battle showing fallen units
+## Second battle showing fallen units
 
-![](https://raw.githubusercontent.com/hackedpassword/Unciv-Assets/refs/heads/main/Images/Ultima%20V/First_battle.png)
+..and now perfected.
+
+![](https://raw.githubusercontent.com/hackedpassword/Unciv-Assets/refs/heads/main/Images/Ultima%20V/Second%20battle.png)
 
 Additionally, monster spawns have been kept under control, producing a much more reasonable field of enemies, and per class/type too. Prior, it was an onslaught!
 
