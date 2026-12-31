@@ -411,10 +411,6 @@ _|_____
 		"column": 90,
 		"row": 0,			
 		"uniques": ["This Promotion is free",
-			"Free [Splat] appears <upon being defeated> <for [Base form] units>",
-			"Free [Splat2] appears <upon being defeated> <for [2nd Form] units>",
-			"Free [Splat3] appears <upon being defeated> <for [3rd Form] units>",
-			"Free [Splat4] appears <upon being defeated> <for [4th Form] units>",
 			"[This Unit] is destroyed <upon being defeated>",
 		],
 	},
@@ -432,6 +428,9 @@ _|_____
 		One of the additionally cool options here is to leave corpses on the world map. We're not doing massive Civ-like
 		several-hundred unit battles, and, if a corpse is found amidst travels it might be able to be identified, at least
 		by Party (e.g. by civ).
+
+		Another interesting vice is that the same behaviors here cannot be applied to barbarian units, those must be
+		assigned in UnitTypes. It seems like promos behave differently with them - tbd.
 
 	*/
 	{	// Free unit appearing isn't the same as a terrain sprite random pool.

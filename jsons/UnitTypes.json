@@ -39,7 +39,7 @@
 
 			"[This Unit] loses the [Boarding galley] promotion <in tiles not adjacent to [Grassland] tiles>",
 
-			//"When defeating a [Barbarian] unit, earn [5] Gold and recruit it",  // modchecker won't budge, how to use this?
+			"When defeating a [Barbarian] unit, earn [50] Gold",
 			"Never appears as a Barbarian unit",
 			"Cannot be purchased",
 			"Unbuildable",
@@ -51,8 +51,10 @@
 		"movementType": "Land", 
 		"uniques": ["[This Unit] gains the [Init party member] promotion",
 			"Player",
+			"[+2] Sight",
 			"[This Unit] gains the [Status] promotion",
 			"[This Unit] gains the [Open terrain] promotion <upon entering a [Farm] tile>",
+			"When defeating a [Barbarian] unit, earn [50] Gold",
 			"Never appears as a Barbarian unit",
 			"Cannot be purchased",
 			"Unbuildable",
@@ -63,8 +65,10 @@
 		"movementType": "Land", 
 		"uniques": ["[This Unit] gains the [Init party member] promotion",
 			"Player",
+			"[+1] Sight",
 			"[This Unit] gains the [Status] promotion",
 			"[This Unit] gains the [Open terrain] promotion <upon entering a [Farm] tile>",
+			"When defeating a [Barbarian] unit, earn [50] Gold",
 			"Never appears as a Barbarian unit",
 			"Cannot be purchased",
 			"Unbuildable",
@@ -75,8 +79,10 @@
 		"movementType": "Land", 
 		"uniques": ["[This Unit] gains the [Init party member] promotion",
 			"Player",
+			"[+3] Sight",
 			"[This Unit] gains the [Status] promotion",
 			"Double movement in [Forest]",
+			"When defeating a [Barbarian] unit, earn [50] Gold",
 			"Never appears as a Barbarian unit",
 			"Cannot be purchased",
 			"Unbuildable",
@@ -87,7 +93,10 @@
 		"movementType": "Land", 
 		"uniques": ["[This Unit] gains the [Init party member] promotion",
 			"Player",
+			"[+3] Sight",
+			"Can see over obstacles",
 			"[This Unit] gains the [Status] promotion",
+			"When defeating a [Barbarian] unit, earn [50] Gold",
 			"Never appears as a Barbarian unit",
 			"Cannot be purchased",
 			"Unbuildable",
@@ -98,9 +107,11 @@
 		"movementType": "Land",
 		"uniques": ["[This Unit] gains the [Init party member] promotion",
 			"Player",
+			"[+1] Sight",
 			"[This Unit] gains the [Status] promotion",
 			//"[This Unit] gains the [yerded] status for [5] turn(s)",
 			"Double movement in [River]",
+			"When defeating a [Barbarian] unit, earn [50] Gold",
 			"Never appears as a Barbarian unit",
 			"Cannot be purchased",
 			"Unbuildable",
@@ -114,10 +125,16 @@
 		"name": "Monster",  // generic land enemy class
 		"movementType": "Land",
 		"uniques": [
+			"Enemy",
+			"[+1] Sight",
 			"Only available <every [5] turns>",
 			"Cannot be purchased",
 			"[This Unit] gains the [Monster defaults] promotion",
 			"Double movement in [Woods]",
+			"Free [Splat] appears <upon being defeated> <for [Base form] units>",
+			"Free [Splat2] appears <upon being defeated> <for [2nd Form] units>",
+			"Free [Splat3] appears <upon being defeated> <for [3rd Form] units>",
+			"Free [Splat4] appears <upon being defeated> <for [4th Form] units>",
 			//"Unbuildable",  // Activate to turn off monster spawns
 		]
 	},
@@ -125,6 +142,7 @@
 		"name": "Sea Monster",  // generic water enemy class
 		"movementType": "Water",
 		"uniques": [
+			"Enemy",
 			"Only available <every [3] turns>",
 			"Cannot be purchased",
 			"Double movement in [Rough Ocean]",
@@ -134,13 +152,19 @@
 		"name": "Trolls",
 		"movementType": "Land",
 		"uniques": [
-			"Only available <every [2] turns>",
-			"[This Unit] gains the [Monster defaults] promotion",
-			"[This Unit] gains the [yerded] status for [4] turn(s) <upon turn start>",
-			"[This Unit] is destroyed <upon losing the [yerded] status>",
+			"Enemy",
+			"[+1] Sight",
+			"Only available <every [2] turns>",  // wait, does this _also_ silence uniques while spawned?
+			//"[This Unit] gains the [Monster defaults] promotion",
+			//"[This Unit] gains the [yerded] status for [4] turn(s)",
+			//"[This Unit] is destroyed <upon losing the [yerded] status>",
 			"Cannot be purchased",
 			"Double movement in [Brush]",
 			"Destroys tile improvements when attacking",
+			"Free [Splat] appears <upon being defeated> <for [Base form] units>",
+			"Free [Splat2] appears <upon being defeated> <for [2nd Form] units>",
+			"Free [Splat3] appears <upon being defeated> <for [3rd Form] units>",
+			"Free [Splat4] appears <upon being defeated> <for [4th Form] units>",
 		]
 	},
 	{
