@@ -12,11 +12,17 @@
 
 ## Second battle showing fallen units
 
-..and now perfected.
+..and now perfected. Made a massive battle scenario to really test this out:
 
 ![](https://raw.githubusercontent.com/hackedpassword/Unciv-Assets/refs/heads/main/Images/Ultima%20V/Second%20battle.png)
 
+Splats (red) remain for a few turns then gone, corpses linger forever or until disbanded.
+
 Additionally, monster spawns have been kept under control, producing a much more reasonable field of enemies, and per class/type too. Prior, it was an onslaught!
+
+Each form has an associated fallen sprite, currently split between `splat` for enemies and `corpse` for allies. The fallen can be persistent, or blink out after X turns.
+
+With this update the fallen unit system is ready for building upon.
 
 ## True embarkment
 
